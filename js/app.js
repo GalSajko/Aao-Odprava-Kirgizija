@@ -76,31 +76,100 @@
     b.unreported = divIcon(SVG.hill(b.color, '#3a2018'), 18, 13, 12);
   });
 
-  var heatMode = false;
-  var summitMarkers = []; // { marker, elevation, reported } for every peak on the map
+  // ---------- Colour by expedition ----------
+  // Chosen so that all are distinguishable, also with colour blindness, and expeditions that share
+  // a peak contrast most. Keys are the expedition ids made by parser.js from the headings in
+  // expedition_reports.md; add a colour here when a new expedition is added.
 
-  function summitIcon(elevation, reported) {
-    if (heatMode && elevation) {
+  var EXPEDITION_COLOURS = {
+    'exp-ruska-odprava-2008': '#257de0',
+    'exp-anglesko-ameriska-odprava-2010': '#7fd3f7',
+    'exp-danska-odprava-2011': '#ec4647',
+    'exp-spanska-odprava-2011': '#8c0f1f',
+    'exp-odprava-brighton-tremellen-2011': '#008a17',
+    'exp-bristol-odprava-2013': '#ffe04d',
+    'exp-britansko-novozelandska-odprava-2013': '#c2189b',
+    'exp-ameriska-vice-odprava-2013': '#8fd14f',
+    'exp-nizozemska-odprava-2018': '#111827',
+    'exp-odprava-ao-kamnik-2022': '#5c1a72',
+    'exp-poljska-odprava-2024': '#006d77',
+    'exp-baskovska-odprava-2025': '#ffb8a0'
+  };
+  var OTHER_EXPEDITION = '#8a7a5c'; // expeditions without a colour above
+
+  function expeditionColour(exp) {
+    return EXPEDITION_COLOURS[exp.id] || OTHER_EXPEDITION;
+  }
+
+  // Expeditions that climbed a peak, each once, in the order of the report.
+  function peakExpeditions(peak) {
+    return peak.ascents.map(function (a) { return a.expedition; })
+      .filter(function (exp, i, all) { return all.indexOf(exp) === i; });
+  }
+
+  // Peak triangle cut by vertical lines into parts of equal area, one per colour.
+  function slicedPeakSvg(colours) {
+    function x(t) { return t <= 0.5 ? 1 + 20 * Math.sqrt(t / 2) : 21 - 20 * Math.sqrt((1 - t) / 2); }
+    function point(px) { return px.toFixed(2) + ' ' + (1 + 1.8 * Math.abs(px - 11)).toFixed(2); }
+    var n = colours.length;
+    var parts = colours.map(function (colour, i) {
+      var a = x(i / n), b = x((i + 1) / n);
+      return '<path d="M' + a.toFixed(2) + ' 19 L' + point(a) + (a < 11 && b > 11 ? ' L11 1' : '') +
+        ' L' + point(b) + ' L' + b.toFixed(2) + ' 19 Z" fill="' + colour + '"/>' +
+        (i ? '<path d="M' + a.toFixed(2) + ' 19 L' + point(a) + '" stroke="#fff" stroke-width="0.8"/>' : '');
+    }).join('');
+    return '<svg width="22" height="20" viewBox="0 0 22 20">' + parts +
+      '<path d="M11 1 L21 19 H1 Z" fill="none" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/></svg>';
+  }
+
+  // ---------- Colour mode ----------
+
+  var colourMode = 'standard'; // 'standard', 'height' or 'expedition'
+  var summitMarkers = []; // { marker, elevation, peak } for every summit on the map; peak is null for unreported ones
+
+  function summitIcon(elevation, peak) {
+    if (colourMode === 'height' && elevation) {
       var band = HEAT_BANDS.filter(function (b) { return elevation >= b.from; }).pop();
-      return reported ? band.reported : band.unreported;
+      return peak ? band.reported : band.unreported;
     }
-    if (!reported) return ICONS.unreported;
+    if (!peak) return ICONS.unreported;
+    if (colourMode === 'expedition') {
+      var exps = peakExpeditions(peak);
+      return exps.length ? divIcon(slicedPeakSvg(exps.map(expeditionColour)), 22, 20, 18) : ICONS['peak-neutral'];
+    }
     return elevation >= HIGH_PEAK ? ICONS['peak-high'] : ICONS['peak-low'];
   }
 
-  function setupHeatToggle() {
+  function setupColourModes(data) {
     var scale = document.getElementById('heat-scale');
     scale.setAttribute('aria-label', 'Barvna lestvica višin v metrih, od svetle (nizko) do temne (visoko)');
     scale.innerHTML = HEAT_BANDS.map(function (b) {
       return '<span><i style="background:' + b.color + '"></i>' + esc(b.label) + '</span>';
     }).join('');
-    var toggle = document.getElementById('toggle-heat');
+
+    document.getElementById('exp-colours').innerHTML = data.expeditions.filter(function (exp) {
+      return data.peaks.some(function (p) { return peakExpeditions(p).indexOf(exp) !== -1; });
+    }).map(function (exp) {
+      return '<div><i style="background:' + expeditionColour(exp) + '"></i>' + esc(exp.name) + '</div>';
+    }).join('');
+
+    var heat = document.getElementById('toggle-heat');
+    var byExp = document.getElementById('toggle-exp-colours');
     function update() {
-      heatMode = toggle.checked;
-      document.body.classList.toggle('heat-mode', heatMode);
-      summitMarkers.forEach(function (s) { s.marker.setIcon(summitIcon(s.elevation, s.reported)); });
+      colourMode = heat.checked ? 'height' : byExp.checked ? 'expedition' : 'standard';
+      document.body.classList.toggle('heat-mode', colourMode === 'height');
+      document.body.classList.toggle('exp-mode', colourMode === 'expedition');
+      summitMarkers.forEach(function (s) {
+        if (s.peak) {
+          s.marker.options.title = s.peak.name + (colourMode === 'expedition'
+            ? '\n' + peakExpeditions(s.peak).map(function (exp) { return exp.name; }).join('\n') : '');
+        }
+        s.marker.setIcon(summitIcon(s.elevation, s.peak));
+      });
     }
-    toggle.addEventListener('change', update);
+    // Only one colour mode at a time.
+    heat.addEventListener('change', function () { if (heat.checked) byExp.checked = false; update(); });
+    byExp.addEventListener('change', function () { if (byExp.checked) heat.checked = false; update(); });
     update();
   }
 
@@ -500,10 +569,10 @@
     var group = L.layerGroup([], { attribution: 'Višine: Copernicus DEM &copy; DLR, Airbus, ESA' });
     (geojson.features || []).forEach(function (f) {
       var c = f.geometry.coordinates;
-      var marker = L.marker([c[1], c[0]], { icon: summitIcon(f.properties.elevation, false), title: 'Neimenovan vrh (~' + f.properties.elevation + ' m)', zIndexOffset: -2000 })
+      var marker = L.marker([c[1], c[0]], { icon: summitIcon(f.properties.elevation, null), title: 'Neimenovan vrh (~' + f.properties.elevation + ' m)', zIndexOffset: -2000 })
         .bindPopup(unreportedHtml(c[1], c[0], f.properties), { maxWidth: 280 })
         .addTo(group);
-      summitMarkers.push({ marker: marker, elevation: f.properties.elevation, reported: false });
+      summitMarkers.push({ marker: marker, elevation: f.properties.elevation, peak: null });
     });
     group.getAttribution = function () { return group.options.attribution; };
     var toggle = document.getElementById('toggle-unreported');
@@ -532,7 +601,7 @@
     var bounds = [];
 
     data.peaks.forEach(function (peak) {
-      var marker = L.marker([peak.lat, peak.lon], { icon: summitIcon(peak.elevation, true), title: peak.name, riseOnHover: true })
+      var marker = L.marker([peak.lat, peak.lon], { icon: summitIcon(peak.elevation, peak), title: peak.name, riseOnHover: true })
         .bindPopup(function () { return peakHtml(peak, photos); }, {
           maxWidth: popupWidth(),
           minWidth: photosFor(photos, peak.name).length ? popupWidth() : 50,
@@ -541,7 +610,7 @@
         .bindTooltip(esc(peak.name), { permanent: true, direction: 'right', offset: [8, -8], className: 'peak-label' })
         .addTo(peakLayer);
       markersByPeak[peak.id] = marker;
-      summitMarkers.push({ marker: marker, elevation: peak.elevation, reported: true });
+      summitMarkers.push({ marker: marker, elevation: peak.elevation, peak: peak });
       bounds.push([peak.lat, peak.lon]);
     });
 
@@ -976,7 +1045,7 @@
     var layers = render(map, data, photos, results[2], results[3]);
     renderSidebar(map, data, photos, layers);
     setupUnreported(map, results[5]);
-    setupHeatToggle();
+    setupColourModes(data);
     if (data.unmatchedClimbs.length) {
       console.info('Vzponi brez povezanega vrha:', data.unmatchedClimbs.map(function (u) { return u.climb; }));
     }
