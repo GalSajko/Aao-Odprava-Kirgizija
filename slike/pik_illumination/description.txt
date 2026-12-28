@@ -3,7 +3,6 @@
 # severna_stena.jpg: Severna stena z ledenika Djangart, avgust 2026
 # Vrstice, ki se začnejo z #, se ne upoštevajo.
 
-illumination_01: Pik Illumination, Postcard for the Chief, Angleško-Ameriška odprava 2010
 mef2010_3.jpg: Pik Illumination, Postcard for the Chief (S greben in SV stena), Angleško-Ameriška odprava 2010 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-10-16.pdf
 mef2010_14.jpg: Pik Illumination, Pik Howard-Bury, Angleško-Ameriška odprava 2010 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-10-16.pdf
 mef2010_15.jpg: Pik Illumination, Postcard for the Chief, Angleško-Ameriška odprava 2010 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-10-16.pdf
