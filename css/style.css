@@ -47,6 +47,14 @@ body { display: flex; }
 .toggle[hidden] { display: none; }
 .toggle + .toggle { margin-top: 0; }
 
+/* Colour-by-height mode: swaps the two standard peak rows for a colour scale. */
+.legend > .legend-heat { display: none; }
+.heat-mode .legend > .legend-heat { display: flex; }
+.heat-mode .legend > .legend-standard { display: none; }
+.legend > .heat-scale { gap: 2px; margin-top: 4px; }
+.heat-scale > span { flex: 1; font-size: 10px; line-height: 1.3; text-align: center; color: var(--muted); }
+.heat-scale i { display: block; height: 12px; margin-bottom: 2px; border-radius: 2px; }
+
 #peak-filter {
   width: 100%;
   margin-top: 12px;

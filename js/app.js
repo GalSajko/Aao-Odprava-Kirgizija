@@ -13,13 +13,15 @@
   // ---------- Icons (inline SVG, no image files needed) ----------
 
   var SVG = {
-    peak: function (color) {
+    peak: function (color, stroke) {
       return '<svg width="22" height="20" viewBox="0 0 22 20">' +
-        '<path d="M11 1 L21 19 H1 Z" fill="' + color + '" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/>' +
+        '<path d="M11 1 L21 19 H1 Z" fill="' + color + '" stroke="' + (stroke || '#fff') + '" stroke-width="1.5" stroke-linejoin="round"/>' +
         '<path d="M11 1 L14.2 6.8 L12 6 L11 7.5 L9.8 6 L7.8 6.8 Z" fill="#fff"/></svg>';
     },
-    hill: '<svg width="18" height="13" viewBox="0 0 18 13">' +
-      '<path d="M1 12 C4 11 5.5 1.5 9 1.5 S14 11 17 12 Z" fill="#7d858c" stroke="#fff" stroke-width="1.3" stroke-linejoin="round"/></svg>',
+    hill: function (color, stroke) {
+      return '<svg width="18" height="13" viewBox="0 0 18 13">' +
+      '<path d="M1 12 C4 11 5.5 1.5 9 1.5 S14 11 17 12 Z" fill="' + color + '" stroke="' + (stroke || '#fff') + '" stroke-width="1.3" stroke-linejoin="round"/></svg>';
+    },
     basecamp: '<svg width="26" height="22" viewBox="0 0 26 22">' +
       '<path d="M13 2 L24 20 H2 Z" fill="#2e7d32" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/>' +
       '<path d="M13 9 L17 20 H9 Z" fill="#fff"/></svg>',
@@ -48,7 +50,8 @@
   var ICONS = {
     'peak-high': divIcon(SVG.peak(peakColor(HIGH_PEAK)), 22, 20, 18),
     'peak-low': divIcon(SVG.peak(peakColor(0)), 22, 20, 18),
-    unreported: divIcon(SVG.hill, 18, 13, 12),
+    unreported: divIcon(SVG.hill('#7d858c'), 18, 13, 12),
+    'peak-neutral': divIcon(SVG.peak('#7d858c'), 22, 20, 18),
     basecamp: divIcon(SVG.basecamp, 26, 22, 20),
     // Known basecamp of another expedition, shown for reference when a selected expedition's basecamp is unknown.
     'basecamp-other': divIcon(SVG.basecamp.replace('#2e7d32', '#9e9e9e'), 26, 22, 20),
@@ -56,6 +59,50 @@
     mine: divIcon(SVG.mine, 24, 24),
     poi: divIcon(SVG.pass.replace('#1565c0', '#6a1b9a'), 24, 24)
   };
+
+  // ---------- Colour by height ----------
+  // 100 m bands; lightness falls steadily with height, so the order also reads without hue.
+
+  var HEAT_BANDS = [
+    { from: 0, color: '#ffe48f', label: '<4800' },
+    { from: 4800, color: '#fdba4d', label: '4800' },
+    { from: 4900, color: '#f58634', label: '4900' },
+    { from: 5000, color: '#dc4a2a', label: '5000' },
+    { from: 5100, color: '#a31a2c', label: '5100' },
+    { from: 5200, color: '#56082c', label: '5200+' }
+  ];
+  HEAT_BANDS.forEach(function (b) {
+    b.reported = divIcon(SVG.peak(b.color, '#3a2018'), 22, 20, 18);
+    b.unreported = divIcon(SVG.hill(b.color, '#3a2018'), 18, 13, 12);
+  });
+
+  var heatMode = false;
+  var summitMarkers = []; // { marker, elevation, reported } for every peak on the map
+
+  function summitIcon(elevation, reported) {
+    if (heatMode && elevation) {
+      var band = HEAT_BANDS.filter(function (b) { return elevation >= b.from; }).pop();
+      return reported ? band.reported : band.unreported;
+    }
+    if (!reported) return ICONS.unreported;
+    return elevation >= HIGH_PEAK ? ICONS['peak-high'] : ICONS['peak-low'];
+  }
+
+  function setupHeatToggle() {
+    var scale = document.getElementById('heat-scale');
+    scale.setAttribute('aria-label', 'Barvna lestvica višin v metrih, od svetle (nizko) do temne (visoko)');
+    scale.innerHTML = HEAT_BANDS.map(function (b) {
+      return '<span><i style="background:' + b.color + '"></i>' + esc(b.label) + '</span>';
+    }).join('');
+    var toggle = document.getElementById('toggle-heat');
+    function update() {
+      heatMode = toggle.checked;
+      document.body.classList.toggle('heat-mode', heatMode);
+      summitMarkers.forEach(function (s) { s.marker.setIcon(summitIcon(s.elevation, s.reported)); });
+    }
+    toggle.addEventListener('change', update);
+    update();
+  }
 
   // ---------- Helpers ----------
 
@@ -453,9 +500,10 @@
     var group = L.layerGroup([], { attribution: 'Višine: Copernicus DEM &copy; DLR, Airbus, ESA' });
     (geojson.features || []).forEach(function (f) {
       var c = f.geometry.coordinates;
-      L.marker([c[1], c[0]], { icon: ICONS.unreported, title: 'Neimenovan vrh (~' + f.properties.elevation + ' m)', zIndexOffset: -2000 })
+      var marker = L.marker([c[1], c[0]], { icon: summitIcon(f.properties.elevation, false), title: 'Neimenovan vrh (~' + f.properties.elevation + ' m)', zIndexOffset: -2000 })
         .bindPopup(unreportedHtml(c[1], c[0], f.properties), { maxWidth: 280 })
         .addTo(group);
+      summitMarkers.push({ marker: marker, elevation: f.properties.elevation, reported: false });
     });
     group.getAttribution = function () { return group.options.attribution; };
     var toggle = document.getElementById('toggle-unreported');
@@ -484,8 +532,7 @@
     var bounds = [];
 
     data.peaks.forEach(function (peak) {
-      var icon = peak.elevation >= HIGH_PEAK ? ICONS['peak-high'] : ICONS['peak-low'];
-      var marker = L.marker([peak.lat, peak.lon], { icon: icon, title: peak.name, riseOnHover: true })
+      var marker = L.marker([peak.lat, peak.lon], { icon: summitIcon(peak.elevation, true), title: peak.name, riseOnHover: true })
         .bindPopup(function () { return peakHtml(peak, photos); }, {
           maxWidth: popupWidth(),
           minWidth: photosFor(photos, peak.name).length ? popupWidth() : 50,
@@ -494,6 +541,7 @@
         .bindTooltip(esc(peak.name), { permanent: true, direction: 'right', offset: [8, -8], className: 'peak-label' })
         .addTo(peakLayer);
       markersByPeak[peak.id] = marker;
+      summitMarkers.push({ marker: marker, elevation: peak.elevation, reported: true });
       bounds.push([peak.lat, peak.lon]);
     });
 
@@ -928,6 +976,7 @@
     var layers = render(map, data, photos, results[2], results[3]);
     renderSidebar(map, data, photos, layers);
     setupUnreported(map, results[5]);
+    setupHeatToggle();
     if (data.unmatchedClimbs.length) {
       console.info('Vzponi brez povezanega vrha:', data.unmatchedClimbs.map(function (u) { return u.climb; }));
     }
