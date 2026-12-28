@@ -6,6 +6,7 @@
   var ROAD_URL = 'road.geojson';
   var GLACIERS_URL = 'glaciers.geojson';
   var BASEMAP_URL = 'basemap.geojson';
+  var UNREPORTED_URL = 'unreported_peaks.geojson';
   var ROAD_STYLE = { casing: '#5d4037', fill: '#ffd54f' };
   var HIGH_PEAK = 5000; // metres; peaks at or above are drawn in a darker colour
 
@@ -17,6 +18,8 @@
         '<path d="M11 1 L21 19 H1 Z" fill="' + color + '" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/>' +
         '<path d="M11 1 L14.2 6.8 L12 6 L11 7.5 L9.8 6 L7.8 6.8 Z" fill="#fff"/></svg>';
     },
+    hill: '<svg width="18" height="13" viewBox="0 0 18 13">' +
+      '<path d="M1 12 C4 11 5.5 1.5 9 1.5 S14 11 17 12 Z" fill="#7d858c" stroke="#fff" stroke-width="1.3" stroke-linejoin="round"/></svg>',
     basecamp: '<svg width="26" height="22" viewBox="0 0 26 22">' +
       '<path d="M13 2 L24 20 H2 Z" fill="#2e7d32" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/>' +
       '<path d="M13 9 L17 20 H9 Z" fill="#fff"/></svg>',
@@ -45,6 +48,7 @@
   var ICONS = {
     'peak-high': divIcon(SVG.peak(peakColor(HIGH_PEAK)), 22, 20, 18),
     'peak-low': divIcon(SVG.peak(peakColor(0)), 22, 20, 18),
+    unreported: divIcon(SVG.hill, 18, 13, 12),
     basecamp: divIcon(SVG.basecamp, 26, 22, 20),
     // Known basecamp of another expedition, shown for reference when a selected expedition's basecamp is unknown.
     'basecamp-other': divIcon(SVG.basecamp.replace('#2e7d32', '#9e9e9e'), 26, 22, 20),
@@ -354,6 +358,15 @@
       galleryHtml(photosFor(photos, point.name), point.name) + '</div>';
   }
 
+  // Summit found in elevation models that is not in expedition_reports.md.
+  function unreportedHtml(lat, lon, props) {
+    return '<div class="popup"><h3>Neimenovan vrh <span class="elev">(~' + esc(props.elevation) + ' m)</span></h3>' +
+      '<div class="coords">' + formatCoords(lat, lon) + '</div>' +
+      '<div>Relativna višina: ~' + esc(props.prominence) + ' m</div>' +
+      '<div class="note">V naših podatkih ni zabeleženega vzpona, kar ne pomeni, da vrh ni bil preplezan. ' +
+      'Višina je iz modela reliefa; ostri vrhovi so v resnici pogosto okoli 40 m višji.</div></div>';
+  }
+
   // ---------- Map ----------
 
   function createMap() {
@@ -432,6 +445,27 @@
       }).addTo(group);
     });
     return group;
+  }
+
+  // Small grey hills, always drawn below the reported peaks; shown or hidden with the sidebar checkbox.
+  function setupUnreported(map, geojson) {
+    if (!geojson) return;
+    var group = L.layerGroup([], { attribution: 'Višine: Copernicus DEM &copy; DLR, Airbus, ESA' });
+    (geojson.features || []).forEach(function (f) {
+      var c = f.geometry.coordinates;
+      L.marker([c[1], c[0]], { icon: ICONS.unreported, title: 'Neimenovan vrh (~' + f.properties.elevation + ' m)', zIndexOffset: -2000 })
+        .bindPopup(unreportedHtml(c[1], c[0], f.properties), { maxWidth: 280 })
+        .addTo(group);
+    });
+    group.getAttribution = function () { return group.options.attribution; };
+    var toggle = document.getElementById('toggle-unreported');
+    function update() {
+      if (toggle.checked) group.addTo(map); else group.remove();
+    }
+    toggle.addEventListener('change', update);
+    document.getElementById('toggle-unreported-row').hidden = false;
+    document.getElementById('legend-unreported').hidden = false;
+    update();
   }
 
   // Popups with photos: 440 px wide, narrower on small screens.
@@ -885,13 +919,15 @@
     loadOptionalJson(PHOTOS_URL),
     loadOptionalJson(ROAD_URL),
     loadOptionalJson(GLACIERS_URL),
-    loadOptionalJson(BASEMAP_URL)
+    loadOptionalJson(BASEMAP_URL),
+    loadOptionalJson(UNREPORTED_URL)
   ]).then(function (results) {
     if (results[4]) map.cleanBase.addLayer(DjangartTerrain.featuresLayer(results[4], 'basemapPane'));
     var data = DjangartParser.parseReport(results[0]);
     var photos = results[1] || {};
     var layers = render(map, data, photos, results[2], results[3]);
     renderSidebar(map, data, photos, layers);
+    setupUnreported(map, results[5]);
     if (data.unmatchedClimbs.length) {
       console.info('Vzponi brez povezanega vrha:', data.unmatchedClimbs.map(function (u) { return u.climb; }));
     }

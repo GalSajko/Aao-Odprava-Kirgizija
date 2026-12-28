@@ -19,12 +19,14 @@
     <section class="legend">
       <div><span class="legend-icon" data-icon="peak-high"></span> Vrh nad 5000 m</div>
       <div><span class="legend-icon" data-icon="peak-low"></span> Vrh pod 5000 m</div>
+      <div id="legend-unreported" hidden><span class="legend-icon" data-icon="unreported"></span> Vrh nad 4750 m brez zabeleženega vzpona</div>
       <div><span class="legend-icon" data-icon="basecamp"></span> Bazni tabor</div>
       <div id="legend-basecamp-other" hidden><span class="legend-icon" data-icon="basecamp-other"></span> Bazni tabor druge odprave (tabor izbrane ni znan)</div>
       <div><span class="legend-icon" data-icon="pass"></span> Prelaz</div>
       <div><span class="legend-icon" data-icon="mine"></span> Rudnik</div>
       <div><span class="legend-icon legend-road"></span> Cesta Ak-Shyirak – rudnik Togolok</div>
       <label class="toggle"><input type="checkbox" id="toggle-labels"> Pokaži imena vrhov</label>
+      <label class="toggle" id="toggle-unreported-row" hidden><input type="checkbox" id="toggle-unreported" checked> Pokaži vrhove brez zabeleženega vzpona</label>
     </section>
 
     <section class="filters">

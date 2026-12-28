@@ -44,6 +44,8 @@ body { display: flex; }
 .legend > div { display: flex; align-items: center; gap: 8px; }
 .legend-icon { display: inline-flex; width: 24px; justify-content: center; }
 .toggle { margin-top: 6px; cursor: pointer; user-select: none; }
+.toggle[hidden] { display: none; }
+.toggle + .toggle { margin-top: 0; }
 
 #peak-filter {
   width: 100%;

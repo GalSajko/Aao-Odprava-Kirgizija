@@ -1,0 +1,805 @@
+{
+ "type": "FeatureCollection",
+ "source": "Copernicus DEM GLO-30, AWS Terrain Tiles",
+ "method": "Local maxima >= 4750 m (higher of the two models) with prominence >= 30 m in lat 41.55-41.80, lon 78.75-79.15, excluding peaks within 150 m of one in expedition_reports.md. Models read sharp summits about 40 m too low.",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "elevation": 5119,
+    "prominence": 429
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     79.08972,
+     41.69528
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "elevation": 5058,
+    "prominence": 51
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     79.08333,
+     41.71528
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "elevation": 5031,
+    "prominence": 32
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     79.09972,
+     41.695
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "elevation": 4996,
+    "prominence": 316
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.91778,
+     41.64528
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "elevation": 4985,
+    "prominence": 170
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.89056,
+     41.61056
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "elevation": 4973,
+    "prominence": 34
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     79.03333,
+     41.67056
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "elevation": 4970,
+    "prominence": 307
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.83194,
+     41.62972
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "elevation": 4963,
+    "prominence": 600
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.76028,
+     41.55778
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "elevation": 4950,
+    "prominence": 322
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.9225,
+     41.62333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "elevation": 4936,
+    "prominence": 48
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.92472,
+     41.64333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "elevation": 4933,
+    "prominence": 90
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     79.07639,
+     41.70389
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "elevation": 4925,
+    "prominence": 86
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.99083,
+     41.66306
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "elevation": 4907,
+    "prominence": 136
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.88694,
+     41.63694
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "elevation": 4900,
+    "prominence": 385
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.96444,
+     41.6625
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "elevation": 4896,
+    "prominence": 165
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.94694,
+     41.68056
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "elevation": 4894,
+    "prominence": 40
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     79.01417,
+     41.69083
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "elevation": 4885,
+    "prominence": 74
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.84639,
+     41.64528
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "elevation": 4879,
+    "prominence": 122
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.91167,
+     41.61944
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "elevation": 4876,
+    "prominence": 676
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.82833,
+     41.74556
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "elevation": 4876,
+    "prominence": 112
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.75639,
+     41.56333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "elevation": 4870,
+    "prominence": 80
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     79.09028,
+     41.72083
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "elevation": 4866,
+    "prominence": 35
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.83944,
+     41.63667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "elevation": 4863,
+    "prominence": 56
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.83167,
+     41.62417
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "elevation": 4860,
+    "prominence": 88
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.85611,
+     41.60056
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "elevation": 4856,
+    "prominence": 73
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.93667,
+     41.63972
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "elevation": 4854,
+    "prominence": 106
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     79.09389,
+     41.76806
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "elevation": 4852,
+    "prominence": 44
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     79.02444,
+     41.72917
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "elevation": 4848,
+    "prominence": 84
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     79.09139,
+     41.72889
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "elevation": 4848,
+    "prominence": 40
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.83722,
+     41.62056
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "elevation": 4836,
+    "prominence": 75
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.93917,
+     41.68472
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "elevation": 4826,
+    "prominence": 61
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     79.06944,
+     41.71917
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "elevation": 4825,
+    "prominence": 36
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.88611,
+     41.63333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "elevation": 4823,
+    "prominence": 37
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.85194,
+     41.60694
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "elevation": 4822,
+    "prominence": 82
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     79.04444,
+     41.66028
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "elevation": 4819,
+    "prominence": 332
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     79.12278,
+     41.71778
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "elevation": 4810,
+    "prominence": 100
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.88139,
+     41.58083
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "elevation": 4807,
+    "prominence": 100
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     79.04361,
+     41.68
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "elevation": 4804,
+    "prominence": 50
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.91778,
+     41.63056
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "elevation": 4802,
+    "prominence": 39
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.83194,
+     41.74167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "elevation": 4799,
+    "prominence": 110
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.8725,
+     41.74861
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "elevation": 4798,
+    "prominence": 52
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     79.03833,
+     41.71694
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "elevation": 4794,
+    "prominence": 58
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.95306,
+     41.67056
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "elevation": 4790,
+    "prominence": 318
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.875,
+     41.75694
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "elevation": 4789,
+    "prominence": 205
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.92528,
+     41.61278
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "elevation": 4789,
+    "prominence": 272
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     79.12361,
+     41.73889
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "elevation": 4781,
+    "prominence": 274
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.85778,
+     41.74556
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "elevation": 4779,
+    "prominence": 40
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.95278,
+     41.67389
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "elevation": 4774,
+    "prominence": 380
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     79.0725,
+     41.79778
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "elevation": 4769,
+    "prominence": 105
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.81917,
+     41.74806
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "elevation": 4769,
+    "prominence": 104
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.81944,
+     41.63972
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "elevation": 4765,
+    "prominence": 53
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.81556,
+     41.64806
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "elevation": 4762,
+    "prominence": 168
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.89,
+     41.5925
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "elevation": 4759,
+    "prominence": 303
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     79.04083,
+     41.78
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "elevation": 4756,
+    "prominence": 142
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     79.05417,
+     41.68472
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "elevation": 4756,
+    "prominence": 30
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.86028,
+     41.62306
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "elevation": 4755,
+    "prominence": 236
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.98611,
+     41.63083
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "elevation": 4750,
+    "prominence": 42
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     79.04361,
+     41.70611
+    ]
+   }
+  }
+ ]
+}
