@@ -162,6 +162,25 @@ body { display: flex; }
 .peak-label::before { display: none; }
 .show-labels .peak-label { display: block; }
 
+/* Card shown while the mouse is over a peak; a click opens the full popup instead. */
+.hover-card {
+  position: absolute;
+  z-index: 900; /* above popups (700), below map controls (1000) */
+  width: 220px;
+  padding: 8px 10px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, .35);
+  font-size: 12px;
+  line-height: 1.4;
+  pointer-events: none;
+}
+.hover-card[hidden] { display: none; }
+.hover-card img { display: block; width: 100%; height: 120px; object-fit: cover; margin-bottom: 6px; border-radius: 5px; background: var(--bg-soft); }
+.hover-card strong { font-size: 14px; }
+.hover-card .muted { color: var(--muted); }
+#map.near-peak { cursor: pointer; }
+
 /* ---------- Popups ---------- */
 
 .popup h3 { margin: 0 0 2px; font-size: 16px; }

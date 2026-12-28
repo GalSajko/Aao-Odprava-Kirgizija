@@ -125,7 +125,8 @@
   // ---------- Colour mode ----------
 
   var colourMode = 'standard'; // 'standard', 'height' or 'expedition'
-  var summitMarkers = []; // { marker, elevation, peak } for every summit on the map; peak is null for unreported ones
+  // { marker, elevation, peak, name, preview() } for every summit on the map; peak is null for unreported ones.
+  var summitMarkers = [];
 
   function summitIcon(elevation, peak) {
     if (colourMode === 'height' && elevation) {
@@ -160,10 +161,6 @@
       document.body.classList.toggle('heat-mode', colourMode === 'height');
       document.body.classList.toggle('exp-mode', colourMode === 'expedition');
       summitMarkers.forEach(function (s) {
-        if (s.peak) {
-          s.marker.options.title = s.peak.name + (colourMode === 'expedition'
-            ? '\n' + peakExpeditions(s.peak).map(function (exp) { return exp.name; }).join('\n') : '');
-        }
         s.marker.setIcon(summitIcon(s.elevation, s.peak));
       });
     }
@@ -483,6 +480,96 @@
       'Višina je iz modela reliefa; ostri vrhovi so v resnici pogosto okoli 40 m višji.</div></div>';
   }
 
+  // Short version of the peak popup for the hover card.
+  function peakPreviewHtml(peak, photos) {
+    var photo = photosFor(photos, peak.name)[0];
+    var src = photo && (photo.type === 'youtube' ? youtubeThumb(photo.id) : photo.src);
+    var exps = peakExpeditions(peak);
+    return (src ? '<img src="' + esc(src) + '" alt="">' : '') +
+      '<strong>' + esc(peak.name) + '</strong>' +
+      (peak.elevation ? ' <span class="muted">' + esc(peak.elevation) + ' m</span>' : '') +
+      exps.map(function (exp) { return '<div>' + esc(exp.name) + '</div>'; }).join('');
+  }
+
+  // ---------- Hovering and clicking near peaks ----------
+
+  var HIT_RADIUS = { reported: 20, unreported: 17 }; // px from the middle of the icon
+
+  function addSummit(summit) {
+    summitMarkers.push(summit);
+    function label() { summit.marker.getElement().setAttribute('aria-label', summit.name); }
+    if (summit.marker.getElement()) label();
+    summit.marker.on('add', label);
+  }
+
+  // The summit under the mouse: the icon itself if the mouse is on one, otherwise the nearest within
+  // HIT_RADIUS. (Larger icons would overlap their neighbours and catch clicks meant for them.)
+  function summitAt(map, event) {
+    var target = event.target;
+    if (target.closest('.leaflet-popup, .leaflet-control')) return null;
+    var visible = summitMarkers.filter(function (s) { return map.hasLayer(s.marker); });
+    var icon = target.closest('.map-icon');
+    if (icon) return visible.filter(function (s) { return s.marker.getElement() === icon; })[0] || null;
+    var mouse = map.mouseEventToContainerPoint(event);
+    var best = null, bestDistance = Infinity;
+    visible.forEach(function (s) {
+      var d = map.latLngToContainerPoint(s.marker.getLatLng()).subtract([0, s.peak ? 8 : 6]).distanceTo(mouse);
+      if (d <= (s.peak ? HIT_RADIUS.reported : HIT_RADIUS.unreported) && d < bestDistance) { best = s; bestDistance = d; }
+    });
+    return best;
+  }
+
+  function setupPeakPointer(map) {
+    var container = map.getContainer();
+    var card = document.createElement('div');
+    card.className = 'hover-card';
+    card.hidden = true;
+    container.appendChild(card);
+    var hovered = null, timer = null, pinned = null;
+
+    function hide() {
+      clearTimeout(timer);
+      hovered = null;
+      card.hidden = true;
+      container.classList.remove('near-peak');
+    }
+
+    // Beside the icon, on the side with more room, and always fully inside the map.
+    function show(summit) {
+      if (summit.marker.isPopupOpen()) return;
+      card.innerHTML = summit.preview();
+      card.hidden = false;
+      var p = map.latLngToContainerPoint(summit.marker.getLatLng());
+      var size = map.getSize();
+      var left = p.x < size.x / 2 ? p.x + 20 : p.x - 20 - card.offsetWidth;
+      card.style.left = Math.max(4, Math.min(size.x - card.offsetWidth - 4, left)) + 'px';
+      card.style.top = Math.max(4, Math.min(size.y - card.offsetHeight - 4, p.y - 8 - card.offsetHeight / 2)) + 'px';
+    }
+
+    container.addEventListener('pointermove', function (e) {
+      if (e.pointerType !== 'mouse' || e.buttons) return hide(); // touch has no hover; no card while dragging
+      var summit = summitAt(map, e);
+      if (summit === hovered) return;
+      hide();
+      if (!summit) return;
+      hovered = summit;
+      container.classList.add('near-peak');
+      timer = setTimeout(function () { show(summit); }, 80); // not for peaks the mouse only passes over
+    });
+    container.addEventListener('pointerleave', hide);
+    map.on('movestart zoomstart popupopen', hide);
+
+    // A click on an icon is handled by Leaflet (opens the popup, a second click closes it).
+    // A click just beside one arrives here as a map click, after Leaflet has closed any open popup.
+    map.on('preclick', function () {
+      pinned = summitMarkers.filter(function (s) { return s.marker.isPopupOpen(); })[0] || null;
+    });
+    map.on('click', function (e) {
+      var summit = summitAt(map, e.originalEvent);
+      if (summit && summit !== pinned) summit.marker.openPopup();
+    });
+  }
+
   // ---------- Map ----------
 
   function createMap() {
@@ -569,10 +656,17 @@
     var group = L.layerGroup([], { attribution: 'Višine: Copernicus DEM &copy; DLR, Airbus, ESA' });
     (geojson.features || []).forEach(function (f) {
       var c = f.geometry.coordinates;
-      var marker = L.marker([c[1], c[0]], { icon: summitIcon(f.properties.elevation, null), title: 'Neimenovan vrh (~' + f.properties.elevation + ' m)', zIndexOffset: -2000 })
+      var marker = L.marker([c[1], c[0]], { icon: summitIcon(f.properties.elevation, null), zIndexOffset: -2000 })
         .bindPopup(unreportedHtml(c[1], c[0], f.properties), { maxWidth: 280 })
         .addTo(group);
-      summitMarkers.push({ marker: marker, elevation: f.properties.elevation, peak: null });
+      addSummit({
+        marker: marker, elevation: f.properties.elevation, peak: null,
+        name: 'Neimenovan vrh (~' + f.properties.elevation + ' m)',
+        preview: function () {
+          return '<strong>Neimenovan vrh</strong> <span class="muted">~' + esc(f.properties.elevation) + ' m</span>' +
+            '<div class="muted">Brez zabeleženega vzpona</div>';
+        }
+      });
     });
     group.getAttribution = function () { return group.options.attribution; };
     var toggle = document.getElementById('toggle-unreported');
@@ -601,7 +695,7 @@
     var bounds = [];
 
     data.peaks.forEach(function (peak) {
-      var marker = L.marker([peak.lat, peak.lon], { icon: summitIcon(peak.elevation, peak), title: peak.name, riseOnHover: true })
+      var marker = L.marker([peak.lat, peak.lon], { icon: summitIcon(peak.elevation, peak), riseOnHover: true })
         .bindPopup(function () { return peakHtml(peak, photos); }, {
           maxWidth: popupWidth(),
           minWidth: photosFor(photos, peak.name).length ? popupWidth() : 50,
@@ -610,7 +704,10 @@
         .bindTooltip(esc(peak.name), { permanent: true, direction: 'right', offset: [8, -8], className: 'peak-label' })
         .addTo(peakLayer);
       markersByPeak[peak.id] = marker;
-      summitMarkers.push({ marker: marker, elevation: peak.elevation, peak: peak });
+      addSummit({
+        marker: marker, elevation: peak.elevation, peak: peak, name: peak.name,
+        preview: function () { return peakPreviewHtml(peak, photos); }
+      });
       bounds.push([peak.lat, peak.lon]);
     });
 
@@ -1046,6 +1143,7 @@
     renderSidebar(map, data, photos, layers);
     setupUnreported(map, results[5]);
     setupColourModes(data);
+    setupPeakPointer(map);
     if (data.unmatchedClimbs.length) {
       console.info('Vzponi brez povezanega vrha:', data.unmatchedClimbs.map(function (u) { return u.climb; }));
     }
