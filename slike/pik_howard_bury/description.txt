@@ -1,0 +1,13 @@
+# Opisi fotografij za ta vrh.
+# V vsako vrstico napiši ime datoteke, dvopičje in opis, npr.:
+# severna_stena.jpg: Severna stena z ledenika Djangart, avgust 2026
+# Vrstice, ki se začnejo z #, se ne upoštevajo.
+
+howard_bury_01: Pik Howard-Bury, Horseman's Horror, nad ledenikom Djangartynbashi, Angleško-Ameriška odprava 2010
+aaj2024_polish_1.jpg: Pik Howard-Bury, desno Pik Line, tabor na ledeniku Djangartynbashi, Poljska odprava 2024 – Vir: https://americanalpineclub.org/publications/aaj/djangart-range-line-peak
+mef2010_1.jpg: Pik Howard-Bury, Horseman's Horror (SZ stena), nad ledenikom Djangartynbashi, Angleško-Ameriška odprava 2010 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-10-16.pdf
+mef2010_8.jpg: Pik Howard-Bury, nad ledenikom Djangartynbashi, Angleško-Ameriška odprava 2010 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-10-16.pdf
+mef2010_9.jpg: Pik Howard-Bury, Horseman's Horror, nad ledenikom Djangartynbashi, Angleško-Ameriška odprava 2010 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-10-16.pdf
+mef2010_10.jpg: Pik Howard-Bury, Horseman's Horror, nad ledenikom Djangartynbashi, Angleško-Ameriška odprava 2010 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-10-16.pdf
+mef2010_11.jpg: Pik Howard-Bury, nad ledenikom Djangartynbashi, Angleško-Ameriška odprava 2010 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-10-16.pdf
+mef2010_14.jpg: Pik Illumination, Pik Howard-Bury, Angleško-Ameriška odprava 2010 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-10-16.pdf

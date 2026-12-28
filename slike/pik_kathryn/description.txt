@@ -1,0 +1,5 @@
+# Opisi fotografij za ta vrh.
+# V vsako vrstico napiši ime datoteke, dvopičje in opis, npr.:
+# severna_stena.jpg: Severna stena z ledenika Djangart, avgust 2026
+# Vrstice, ki se začnejo z #, se ne upoštevajo.
+kathryn_01: Pik Kathryn, Danska odprava 2011 – Vir: https://www.planetmountain.com/en/news/alpinism/kyrgyzstan-djangart-new-routes-by-danish-expedition.html

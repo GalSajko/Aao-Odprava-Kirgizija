@@ -1,0 +1,7 @@
+# Opisi fotografij za ta vrh.
+# V vsako vrstico napiši ime datoteke, dvopičje in opis, npr.:
+# severna_stena.jpg: Severna stena z ledenika Djangart, avgust 2026
+# Vrstice, ki se začnejo z #, se ne upoštevajo.
+mef2013_2.jpg: Pik Kinmundy, smer prvega vzpona (greben na obzorju), Britansko-Novozelandska odprava 2013 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-13-27.pdf
+mef2013_26.jpg: Pik Kinmundy, smer prvega vzpona, Britansko-Novozelandska odprava 2013 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-13-27.pdf
+mef2013_27.jpg: Pik Kinmundy, smer prvega vzpona, Britansko-Novozelandska odprava 2013 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-13-27.pdf

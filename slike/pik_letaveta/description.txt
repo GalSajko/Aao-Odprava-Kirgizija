@@ -1,0 +1,6 @@
+# Opisi fotografij za ta vrh.
+# V vsako vrstico napiši ime datoteke, dvopičje in opis, npr.:
+# severna_stena.jpg: Severna stena z ledenika Djangart, avgust 2026
+# Vrstice, ki se začnejo z #, se ne upoštevajo.
+aaj2025_basque_4.jpg: Pik Letaveta (levo), Pik Gama, smer na SZ greben Pik Gama, Baskovska odprava 2025 – Foto: Imanol Muro, vir: https://americanalpineclub.org/publications/aaj/djangart-range-four-ascents/
+mef2013_19.jpg: Pik Letaveta, S stran, Britansko-Novozelandska odprava 2013 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-13-27.pdf

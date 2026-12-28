@@ -1,0 +1,6 @@
+# Opisi fotografij za ta vrh.
+# V vsako vrstico napiši ime datoteke, dvopičje in opis, npr.:
+# severna_stena.jpg: Severna stena z ledenika Djangart, avgust 2026
+# Vrstice, ki se začnejo z #, se ne upoštevajo.
+mef2011_3.jpg: Pik Emma, Odprava Brighton-Tremellen 2011 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-11-17.pdf
+mef2011_8.jpg: Pik Emma, V stena, smer prvega vzpona, Odprava Brighton-Tremellen 2011 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-11-17.pdf

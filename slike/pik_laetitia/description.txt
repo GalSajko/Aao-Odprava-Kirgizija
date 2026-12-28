@@ -1,0 +1,8 @@
+# Opisi fotografij za ta vrh.
+# V vsako vrstico napiši ime datoteke, dvopičje in opis, npr.:
+# severna_stena.jpg: Severna stena z ledenika Djangart, avgust 2026
+# Vrstice, ki se začnejo z #, se ne upoštevajo.
+mef2011_5.jpg: Pik Laetitia, dolina Kaichi, Odprava Brighton-Tremellen 2011 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-11-17.pdf
+mef2011_6.jpg: Pik Laetitia, Odprava Brighton-Tremellen 2011 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-11-17.pdf
+mef2011_7.jpg: Pik Laetitia, Odprava Brighton-Tremellen 2011 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-11-17.pdf
+mef2011_10.jpg: Pik Laetitia, The Phoenix (SZ stena), Odprava Brighton-Tremellen 2011 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-11-17.pdf

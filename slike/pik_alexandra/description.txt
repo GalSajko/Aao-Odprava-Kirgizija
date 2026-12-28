@@ -1,0 +1,19 @@
+# Opisi fotografij za ta vrh.
+# V vsako vrstico napiši ime datoteke, dvopičje in opis, npr.:
+# severna_stena.jpg: Severna stena z ledenika Djangart, avgust 2026
+# Vrstice, ki se začnejo z #, se ne upoštevajo.
+
+alexandra_01: Pik Alexandra, Bivouac – French for Mistake, Danska odprava 2011 – Vir: https://www.planetmountain.com/en/news/alpinism/kyrgyzstan-djangart-new-routes-by-danish-expedition.html
+alexandra_02: Pik Alexandra, Bivouac – French for Mistake, Danska odprava 2011 – Vir: https://www.planetmountain.com/en/news/alpinism/kyrgyzstan-djangart-new-routes-by-danish-expedition.html
+pm2011_danish_1.jpg: Pik Alexandra, zadaj Pik After-You, Danska odprava 2011 – Vir: https://www.planetmountain.com/en/news/alpinism/kyrgyzstan-djangart-new-routes-by-danish-expedition.html
+pm2011_danish_2.jpg: Pik Alexandra, Bivouac – French for Mistake, Danska odprava 2011 – Vir: https://www.planetmountain.com/en/news/alpinism/kyrgyzstan-djangart-new-routes-by-danish-expedition.html
+pm2018_dutch_1.jpg: Pik Alexandra, Dutch Direct (S stena), Nizozemska odprava 2018 – Vir: https://www.planetmountain.com/en/news/alpinism/big-dutch-climbs-in-kyrgyzstan-djangart-range.html
+pm2018_dutch_2.jpg: Pik Alexandra, Dutch Direct, Nizozemska odprava 2018 – Vir: https://www.planetmountain.com/en/news/alpinism/big-dutch-climbs-in-kyrgyzstan-djangart-range.html
+pm2018_dutch_3.jpg: Pik Alexandra, Dutch Direct, Nizozemska odprava 2018 – Vir: https://www.planetmountain.com/en/news/alpinism/big-dutch-climbs-in-kyrgyzstan-djangart-range.html
+pm2018_dutch_4.jpg: Pik Alexandra, Dutch Direct, Nizozemska odprava 2018 – Vir: https://www.planetmountain.com/en/news/alpinism/big-dutch-climbs-in-kyrgyzstan-djangart-range.html
+pm2018_dutch_5.jpg: Pik Alexandra, Dutch Direct, Nizozemska odprava 2018 – Vir: https://www.planetmountain.com/en/news/alpinism/big-dutch-climbs-in-kyrgyzstan-djangart-range.html
+pm2018_dutch_6.jpg: Pik Alexandra, Dutch Direct, Nizozemska odprava 2018 – Vir: https://www.planetmountain.com/en/news/alpinism/big-dutch-climbs-in-kyrgyzstan-djangart-range.html
+pm2018_dutch_7.jpg: Pik Alexandra, Dutch Direct, Nizozemska odprava 2018 – Vir: https://www.planetmountain.com/en/news/alpinism/big-dutch-climbs-in-kyrgyzstan-djangart-range.html
+pm2018_dutch_8.jpg: Pik Alexandra, Dutch Direct, Nizozemska odprava 2018 – Vir: https://www.planetmountain.com/en/news/alpinism/big-dutch-climbs-in-kyrgyzstan-djangart-range.html
+pm2018_dutch_9.jpg: Pik Alexandra, Dutch Direct, Nizozemska odprava 2018 – Vir: https://www.planetmountain.com/en/news/alpinism/big-dutch-climbs-in-kyrgyzstan-djangart-range.html
+pm2018_dutch_10.jpg: Pik Alexandra, sestop, Nizozemska odprava 2018 – Vir: https://www.planetmountain.com/en/news/alpinism/big-dutch-climbs-in-kyrgyzstan-djangart-range.html

@@ -1,0 +1,8 @@
+# Opisi fotografij za ta vrh.
+# V vsako vrstico napiši ime datoteke, dvopičje in opis, npr.:
+# severna_stena.jpg: Severna stena z ledenika Djangart, avgust 2026
+# Vrstice, ki se začnejo z #, se ne upoštevajo.
+aaj2013_brnz_1.jpg: (A) Pik After-You, (B) Pik Betelgeuse, (C) Pik Buddyness, (D) Pik 5207, (E) Djanghorn, J greben in prečenje do Pik Betelgeuse, nad ledenikom N1, Britansko-Novozelandska odprava 2013 – Vir: https://americanalpineclub.org/publications/aaj/seven-first-ascents-and-high-traverse-in-djangart-range/
+bristol2013_3.jpg: Pik Betelgeuse, Mulberry Surprise, Bristol odprava 2013 – Vir: https://americanalpineclub.org/wp-content/uploads/2014/07/aaj-13201212603-1404392270.pdf
+mef2013_6.jpg: Djanghorn, Pik 5207, Pik Buddyness, Pik Betelgeuse, Pik After-You, J greben in prečenje do Pik Betelgeuse, Britansko-Novozelandska odprava 2013 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-13-27.pdf
+mef2013_7.jpg: Djanghorn, Pik 5207, Pik Buddyness, Pik Betelgeuse, Pik After-You ('Dawn Wall'), nad ledenikom N2, Britansko-Novozelandska odprava 2013 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-13-27.pdf

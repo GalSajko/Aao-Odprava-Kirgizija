@@ -1,0 +1,9 @@
+# Opisi fotografij za ta vrh.
+# V vsako vrstico napiši ime datoteke, dvopičje in opis, npr.:
+# severna_stena.jpg: Severna stena z ledenika Djangart, avgust 2026
+# Vrstice, ki se začnejo z #, se ne upoštevajo.
+mef2013_3.jpg: Pik MacMillan, Frima Face, nad ledenikom N2, Britansko-Novozelandska odprava 2013 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-13-27.pdf
+mef2013_4.jpg: Pik MacMillan, Frima Face (SZ stena), nad ledenikom N2, Britansko-Novozelandska odprava 2013 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-13-27.pdf
+mef2013_15.jpg: Pik MacMillan, Frima Face, Britansko-Novozelandska odprava 2013 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-13-27.pdf
+mef2013_16.jpg: Pik MacMillan, Frima Face, Britansko-Novozelandska odprava 2013 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-13-27.pdf
+mef2013_18.jpg: Pik MacMillan, sestop, Britansko-Novozelandska odprava 2013 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-13-27.pdf

@@ -1,0 +1,562 @@
+{
+ "djanghorn": [
+  {
+   "src": "slike/djanghorn/aaj2013_brnz_1.jpg",
+   "caption": "(A) Pik After-You, (B) Pik Betelgeuse, (C) Pik Buddyness, (D) Pik 5207, (E) Djanghorn, J greben in prečenje do Pik Betelgeuse, nad ledenikom N1, Britansko-Novozelandska odprava 2013 – Vir: https://americanalpineclub.org/publications/aaj/seven-first-ascents-and-high-traverse-in-djangart-range/"
+  },
+  {
+   "src": "slike/djanghorn/aaj2013_brnz_5.jpg",
+   "caption": "Djanghorn, J greben, Britansko-Novozelandska odprava 2013 – Vir: https://americanalpineclub.org/publications/aaj/seven-first-ascents-and-high-traverse-in-djangart-range/"
+  },
+  {
+   "src": "slike/djanghorn/mef2013_6.jpg",
+   "caption": "Djanghorn, Pik 5207, Pik Buddyness, Pik Betelgeuse, Pik After-You, J greben in prečenje do Pik Betelgeuse, Britansko-Novozelandska odprava 2013 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-13-27.pdf"
+  },
+  {
+   "src": "slike/djanghorn/mef2013_7.jpg",
+   "caption": "Djanghorn, Pik 5207, Pik Buddyness, Pik Betelgeuse, Pik After-You ('Dawn Wall'), nad ledenikom N2, Britansko-Novozelandska odprava 2013 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-13-27.pdf"
+  },
+  {
+   "src": "slike/djanghorn/mef2013_8.jpg",
+   "caption": "Djanghorn, Pik After-You, V stena ('Dawn Wall'), nad ledenikom N2, Britansko-Novozelandska odprava 2013 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-13-27.pdf"
+  },
+  {
+   "src": "slike/djanghorn/mef2013_9.jpg",
+   "caption": "Djanghorn, JZ stena, nad ledenikom N1, Britansko-Novozelandska odprava 2013 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-13-27.pdf"
+  },
+  {
+   "src": "slike/djanghorn/mef2013_11.jpg",
+   "caption": "Djanghorn, JV stena, nad ledenikom N2, Britansko-Novozelandska odprava 2013 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-13-27.pdf"
+  },
+  {
+   "src": "slike/djanghorn/mef2013_20.jpg",
+   "caption": "Djanghorn, J greben, Britansko-Novozelandska odprava 2013 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-13-27.pdf"
+  },
+  {
+   "src": "slike/djanghorn/mef2013_21.jpg",
+   "caption": "Djanghorn, J greben, Britansko-Novozelandska odprava 2013 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-13-27.pdf"
+  },
+  {
+   "src": "slike/djanghorn/mef2013_22.jpg",
+   "caption": "Djanghorn, J greben, Britansko-Novozelandska odprava 2013 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-13-27.pdf"
+  }
+ ],
+ "pik_4887": [
+  {
+   "src": "slike/pik_4887/4887_01.jpg",
+   "caption": "Pik 4887, He Perdut el Guant i les Forces (Z žleb in J greben), Španska odprava 2011 – Vir: https://americanalpineclub.org/publications/aaj/rakhmat-5144m-north-face-and-northeast-ridge-pik-4887m-west-face-and-south-ridge-tushunbodum-5081m-north-face/"
+  },
+  {
+   "src": "slike/pik_4887/aaj2011_spanish_4.jpg",
+   "caption": "Pik 4887 (južni vrh), zadaj Pik Tushunbodum, Španska odprava 2011 – Vir: https://americanalpineclub.org/publications/aaj/rakhmat-5144m-north-face-and-northeast-ridge-pik-4887m-west-face-and-south-ridge-tushunbodum-5081m-north-face/"
+  }
+ ],
+ "pik_5207": [
+  {
+   "src": "slike/pik_5207/aaj2013_brnz_1.jpg",
+   "caption": "(A) Pik After-You, (B) Pik Betelgeuse, (C) Pik Buddyness, (D) Pik 5207, (E) Djanghorn, J greben in prečenje do Pik Betelgeuse, nad ledenikom N1, Britansko-Novozelandska odprava 2013 – Vir: https://americanalpineclub.org/publications/aaj/seven-first-ascents-and-high-traverse-in-djangart-range/"
+  },
+  {
+   "src": "slike/pik_5207/mef2013_6.jpg",
+   "caption": "Djanghorn, Pik 5207, Pik Buddyness, Pik Betelgeuse, Pik After-You, J greben in prečenje do Pik Betelgeuse, Britansko-Novozelandska odprava 2013 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-13-27.pdf"
+  },
+  {
+   "src": "slike/pik_5207/mef2013_7.jpg",
+   "caption": "Djanghorn, Pik 5207, Pik Buddyness, Pik Betelgeuse, Pik After-You ('Dawn Wall'), nad ledenikom N2, Britansko-Novozelandska odprava 2013 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-13-27.pdf"
+  },
+  {
+   "src": "slike/pik_5207/mef2013_23.jpg",
+   "caption": "Pik 5207, Pik Buddyness, prečenje grebena, Britansko-Novozelandska odprava 2013 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-13-27.pdf"
+  }
+ ],
+ "pik_after_you": [
+  {
+   "src": "slike/pik_after_you/after_you_01.jpg",
+   "caption": "Pik After-You, V stena, Danska odprava 2011 – Vir: https://www.planetmountain.com/en/news/alpinism/kyrgyzstan-djangart-new-routes-by-danish-expedition.html"
+  },
+  {
+   "src": "slike/pik_after_you/aaj2013_brnz_1.jpg",
+   "caption": "(A) Pik After-You, (B) Pik Betelgeuse, (C) Pik Buddyness, (D) Pik 5207, (E) Djanghorn, J greben in prečenje do Pik Betelgeuse, nad ledenikom N1, Britansko-Novozelandska odprava 2013 – Vir: https://americanalpineclub.org/publications/aaj/seven-first-ascents-and-high-traverse-in-djangart-range/"
+  },
+  {
+   "src": "slike/pik_after_you/aaj2013_vice_1.jpg",
+   "caption": "Pik After-You, Turd-Burg Indirect (SZ stena in S greben), Ameriška VICE odprava 2013 – Vir: https://americanalpineclub.org/publications/aaj/first-ascents-of-peak-after-you-peak-5318m-peak-buddyness-and-other-summits/"
+  },
+  {
+   "src": "slike/pik_after_you/aaj2013_vice_3.jpg",
+   "caption": "Pik After-You, Turd-Burg Indirect, Ameriška VICE odprava 2013 – Vir: https://americanalpineclub.org/publications/aaj/first-ascents-of-peak-after-you-peak-5318m-peak-buddyness-and-other-summits/"
+  },
+  {
+   "src": "slike/pik_after_you/aaj2013_vice_4.jpg",
+   "caption": "Pik After-You, Pik Buddyness, Ameriška VICE odprava 2013 – Vir: https://americanalpineclub.org/publications/aaj/first-ascents-of-peak-after-you-peak-5318m-peak-buddyness-and-other-summits/"
+  },
+  {
+   "src": "slike/pik_after_you/bristol2013_8.jpg",
+   "caption": "Pik After-You, J stena, Bristol odprava 2013 – Vir: https://americanalpineclub.org/wp-content/uploads/2014/07/aaj-13201212603-1404392270.pdf"
+  },
+  {
+   "src": "slike/pik_after_you/mef2010_6.jpg",
+   "caption": "Pik After-You, nad ledenikom N1, Angleško-Ameriška odprava 2010 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-10-16.pdf"
+  },
+  {
+   "src": "slike/pik_after_you/mef2010_7.jpg",
+   "caption": "Pik After-You, nad ledenikom N2, Angleško-Ameriška odprava 2010 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-10-16.pdf"
+  },
+  {
+   "src": "slike/pik_after_you/mef2011_2.jpg",
+   "caption": "Pik After-You, Odprava Brighton-Tremellen 2011 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-11-17.pdf"
+  },
+  {
+   "src": "slike/pik_after_you/mef2011_9.jpg",
+   "caption": "Pik After-You, Z stena, poskus vzpona, Odprava Brighton-Tremellen 2011 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-11-17.pdf"
+  },
+  {
+   "src": "slike/pik_after_you/mef2013_6.jpg",
+   "caption": "Djanghorn, Pik 5207, Pik Buddyness, Pik Betelgeuse, Pik After-You, J greben in prečenje do Pik Betelgeuse, Britansko-Novozelandska odprava 2013 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-13-27.pdf"
+  },
+  {
+   "src": "slike/pik_after_you/mef2013_7.jpg",
+   "caption": "Djanghorn, Pik 5207, Pik Buddyness, Pik Betelgeuse, Pik After-You ('Dawn Wall'), nad ledenikom N2, Britansko-Novozelandska odprava 2013 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-13-27.pdf"
+  },
+  {
+   "src": "slike/pik_after_you/mef2013_8.jpg",
+   "caption": "Djanghorn, Pik After-You, V stena ('Dawn Wall'), nad ledenikom N2, Britansko-Novozelandska odprava 2013 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-13-27.pdf"
+  },
+  {
+   "src": "slike/pik_after_you/mef2013_10.jpg",
+   "caption": "Pik After-You, nad ledenikom N1, Britansko-Novozelandska odprava 2013 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-13-27.pdf"
+  },
+  {
+   "type": "youtube",
+   "id": "KvyVNC5YVDQ",
+   "src": "https://www.youtube.com/watch?v=KvyVNC5YVDQ",
+   "caption": "Pik After-You, Turd-Burg Indirect, film Djangart Unchained, Ameriška VICE odprava 2013 – Vir: https://www.youtube.com/watch?v=KvyVNC5YVDQ"
+  }
+ ],
+ "pik_alexandra": [
+  {
+   "src": "slike/pik_alexandra/alexandra_01.jpg",
+   "caption": "Pik Alexandra, Bivouac – French for Mistake, Danska odprava 2011 – Vir: https://www.planetmountain.com/en/news/alpinism/kyrgyzstan-djangart-new-routes-by-danish-expedition.html"
+  },
+  {
+   "src": "slike/pik_alexandra/alexandra_02.jpg",
+   "caption": "Pik Alexandra, Bivouac – French for Mistake, Danska odprava 2011 – Vir: https://www.planetmountain.com/en/news/alpinism/kyrgyzstan-djangart-new-routes-by-danish-expedition.html"
+  },
+  {
+   "src": "slike/pik_alexandra/pm2011_danish_1.jpg",
+   "caption": "Pik Alexandra, zadaj Pik After-You, Danska odprava 2011 – Vir: https://www.planetmountain.com/en/news/alpinism/kyrgyzstan-djangart-new-routes-by-danish-expedition.html"
+  },
+  {
+   "src": "slike/pik_alexandra/pm2011_danish_2.jpg",
+   "caption": "Pik Alexandra, Bivouac – French for Mistake, Danska odprava 2011 – Vir: https://www.planetmountain.com/en/news/alpinism/kyrgyzstan-djangart-new-routes-by-danish-expedition.html"
+  },
+  {
+   "src": "slike/pik_alexandra/pm2018_dutch_1.jpg",
+   "caption": "Pik Alexandra, Dutch Direct (S stena), Nizozemska odprava 2018 – Vir: https://www.planetmountain.com/en/news/alpinism/big-dutch-climbs-in-kyrgyzstan-djangart-range.html"
+  },
+  {
+   "src": "slike/pik_alexandra/pm2018_dutch_2.jpg",
+   "caption": "Pik Alexandra, Dutch Direct, Nizozemska odprava 2018 – Vir: https://www.planetmountain.com/en/news/alpinism/big-dutch-climbs-in-kyrgyzstan-djangart-range.html"
+  },
+  {
+   "src": "slike/pik_alexandra/pm2018_dutch_3.jpg",
+   "caption": "Pik Alexandra, Dutch Direct, Nizozemska odprava 2018 – Vir: https://www.planetmountain.com/en/news/alpinism/big-dutch-climbs-in-kyrgyzstan-djangart-range.html"
+  },
+  {
+   "src": "slike/pik_alexandra/pm2018_dutch_4.jpg",
+   "caption": "Pik Alexandra, Dutch Direct, Nizozemska odprava 2018 – Vir: https://www.planetmountain.com/en/news/alpinism/big-dutch-climbs-in-kyrgyzstan-djangart-range.html"
+  },
+  {
+   "src": "slike/pik_alexandra/pm2018_dutch_5.jpg",
+   "caption": "Pik Alexandra, Dutch Direct, Nizozemska odprava 2018 – Vir: https://www.planetmountain.com/en/news/alpinism/big-dutch-climbs-in-kyrgyzstan-djangart-range.html"
+  },
+  {
+   "src": "slike/pik_alexandra/pm2018_dutch_6.jpg",
+   "caption": "Pik Alexandra, Dutch Direct, Nizozemska odprava 2018 – Vir: https://www.planetmountain.com/en/news/alpinism/big-dutch-climbs-in-kyrgyzstan-djangart-range.html"
+  },
+  {
+   "src": "slike/pik_alexandra/pm2018_dutch_7.jpg",
+   "caption": "Pik Alexandra, Dutch Direct, Nizozemska odprava 2018 – Vir: https://www.planetmountain.com/en/news/alpinism/big-dutch-climbs-in-kyrgyzstan-djangart-range.html"
+  },
+  {
+   "src": "slike/pik_alexandra/pm2018_dutch_8.jpg",
+   "caption": "Pik Alexandra, Dutch Direct, Nizozemska odprava 2018 – Vir: https://www.planetmountain.com/en/news/alpinism/big-dutch-climbs-in-kyrgyzstan-djangart-range.html"
+  },
+  {
+   "src": "slike/pik_alexandra/pm2018_dutch_9.jpg",
+   "caption": "Pik Alexandra, Dutch Direct, Nizozemska odprava 2018 – Vir: https://www.planetmountain.com/en/news/alpinism/big-dutch-climbs-in-kyrgyzstan-djangart-range.html"
+  },
+  {
+   "src": "slike/pik_alexandra/pm2018_dutch_10.jpg",
+   "caption": "Pik Alexandra, sestop, Nizozemska odprava 2018 – Vir: https://www.planetmountain.com/en/news/alpinism/big-dutch-climbs-in-kyrgyzstan-djangart-range.html"
+  }
+ ],
+ "pik_betelgeuse": [
+  {
+   "src": "slike/pik_betelgeuse/aaj2013_brnz_1.jpg",
+   "caption": "(A) Pik After-You, (B) Pik Betelgeuse, (C) Pik Buddyness, (D) Pik 5207, (E) Djanghorn, J greben in prečenje do Pik Betelgeuse, nad ledenikom N1, Britansko-Novozelandska odprava 2013 – Vir: https://americanalpineclub.org/publications/aaj/seven-first-ascents-and-high-traverse-in-djangart-range/"
+  },
+  {
+   "src": "slike/pik_betelgeuse/bristol2013_3.jpg",
+   "caption": "Pik Betelgeuse, Mulberry Surprise, Bristol odprava 2013 – Vir: https://americanalpineclub.org/wp-content/uploads/2014/07/aaj-13201212603-1404392270.pdf"
+  },
+  {
+   "src": "slike/pik_betelgeuse/mef2013_6.jpg",
+   "caption": "Djanghorn, Pik 5207, Pik Buddyness, Pik Betelgeuse, Pik After-You, J greben in prečenje do Pik Betelgeuse, Britansko-Novozelandska odprava 2013 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-13-27.pdf"
+  },
+  {
+   "src": "slike/pik_betelgeuse/mef2013_7.jpg",
+   "caption": "Djanghorn, Pik 5207, Pik Buddyness, Pik Betelgeuse, Pik After-You ('Dawn Wall'), nad ledenikom N2, Britansko-Novozelandska odprava 2013 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-13-27.pdf"
+  }
+ ],
+ "pik_buddyness": [
+  {
+   "src": "slike/pik_buddyness/aaj2013_brnz_1.jpg",
+   "caption": "(A) Pik After-You, (B) Pik Betelgeuse, (C) Pik Buddyness, (D) Pik 5207, (E) Djanghorn, J greben in prečenje do Pik Betelgeuse, nad ledenikom N1, Britansko-Novozelandska odprava 2013 – Vir: https://americanalpineclub.org/publications/aaj/seven-first-ascents-and-high-traverse-in-djangart-range/"
+  },
+  {
+   "src": "slike/pik_buddyness/aaj2013_vice_4.jpg",
+   "caption": "Pik After-You, Pik Buddyness, Ameriška VICE odprava 2013 – Vir: https://americanalpineclub.org/publications/aaj/first-ascents-of-peak-after-you-peak-5318m-peak-buddyness-and-other-summits/"
+  },
+  {
+   "src": "slike/pik_buddyness/aaj2013_vice_5.jpg",
+   "caption": "Pik Buddyness, Last Crusade, Ameriška VICE odprava 2013 – Vir: https://americanalpineclub.org/publications/aaj/first-ascents-of-peak-after-you-peak-5318m-peak-buddyness-and-other-summits/"
+  },
+  {
+   "src": "slike/pik_buddyness/aaj2013_vice_6.jpg",
+   "caption": "Pik Buddyness, Last Crusade, Ameriška VICE odprava 2013 – Vir: https://americanalpineclub.org/publications/aaj/first-ascents-of-peak-after-you-peak-5318m-peak-buddyness-and-other-summits/"
+  },
+  {
+   "src": "slike/pik_buddyness/aaj2013_vice_7.jpg",
+   "caption": "Pik Buddyness, Last Crusade, Ameriška VICE odprava 2013 – Vir: https://americanalpineclub.org/publications/aaj/first-ascents-of-peak-after-you-peak-5318m-peak-buddyness-and-other-summits/"
+  },
+  {
+   "src": "slike/pik_buddyness/mef2013_6.jpg",
+   "caption": "Djanghorn, Pik 5207, Pik Buddyness, Pik Betelgeuse, Pik After-You, J greben in prečenje do Pik Betelgeuse, Britansko-Novozelandska odprava 2013 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-13-27.pdf"
+  },
+  {
+   "src": "slike/pik_buddyness/mef2013_7.jpg",
+   "caption": "Djanghorn, Pik 5207, Pik Buddyness, Pik Betelgeuse, Pik After-You ('Dawn Wall'), nad ledenikom N2, Britansko-Novozelandska odprava 2013 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-13-27.pdf"
+  },
+  {
+   "src": "slike/pik_buddyness/mef2013_23.jpg",
+   "caption": "Pik 5207, Pik Buddyness, prečenje grebena, Britansko-Novozelandska odprava 2013 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-13-27.pdf"
+  }
+ ],
+ "pik_currahee": [
+  {
+   "src": "slike/pik_currahee/bristol2013_1.jpg",
+   "caption": "Pik Currahee, Limbo Ridge, Bristol odprava 2013 – Vir: https://americanalpineclub.org/wp-content/uploads/2014/07/aaj-13201212603-1404392270.pdf"
+  },
+  {
+   "src": "slike/pik_currahee/pm2018_dutch_11.jpg",
+   "caption": "Pik Currahee, Line of Decline, Nizozemska odprava 2018 – Vir: https://www.planetmountain.com/en/news/alpinism/big-dutch-climbs-in-kyrgyzstan-djangart-range.html"
+  },
+  {
+   "src": "slike/pik_currahee/pm2018_dutch_12.jpg",
+   "caption": "Pik Currahee, Line of Decline, Nizozemska odprava 2018 – Vir: https://www.planetmountain.com/en/news/alpinism/big-dutch-climbs-in-kyrgyzstan-djangart-range.html"
+  }
+ ],
+ "pik_drug": [
+  {
+   "src": "slike/pik_drug/drug_01.jpg",
+   "caption": "Pik Drug, Baskovska odprava 2025 – Vir: https://americanalpineclub.org/publications/aaj/djangart-range-four-ascents/"
+  },
+  {
+   "src": "slike/pik_drug/aaj2025_basque_1.jpg",
+   "caption": "Pik Manzano, Pik Gama, Pik Drug, Pik Tushunbodum, pregled pogorja proti jugu, Baskovska odprava 2025 – Podlaga Google Earth, vir: https://americanalpineclub.org/publications/aaj/djangart-range-four-ascents/"
+  }
+ ],
+ "pik_emma": [
+  {
+   "src": "slike/pik_emma/mef2011_3.jpg",
+   "caption": "Pik Emma, Odprava Brighton-Tremellen 2011 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-11-17.pdf"
+  },
+  {
+   "src": "slike/pik_emma/mef2011_8.jpg",
+   "caption": "Pik Emma, V stena, smer prvega vzpona, Odprava Brighton-Tremellen 2011 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-11-17.pdf"
+  }
+ ],
+ "pik_feto": [
+  {
+   "src": "slike/pik_feto/bristol2013_6.jpg",
+   "caption": "Pik Feto, Brian Roberts Route (S stena), Bristol odprava 2013 – Vir: https://americanalpineclub.org/wp-content/uploads/2014/07/aaj-13201212603-1404392270.pdf"
+  }
+ ],
+ "pik_fotheringham": [
+  {
+   "src": "slike/pik_fotheringham/aaj2013_brnz_3.jpg",
+   "caption": "Pik Fotheringham, Britansko-Novozelandska odprava 2013 – Vir: https://americanalpineclub.org/publications/aaj/seven-first-ascents-and-high-traverse-in-djangart-range/"
+  },
+  {
+   "src": "slike/pik_fotheringham/mef2013_1.jpg",
+   "caption": "Pik Fotheringham, V greben, nad ledenikom N2, Britansko-Novozelandska odprava 2013 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-13-27.pdf"
+  },
+  {
+   "src": "slike/pik_fotheringham/mef2013_24.jpg",
+   "caption": "Pik Fotheringham, tabor na ledeniku N2, Britansko-Novozelandska odprava 2013 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-13-27.pdf"
+  },
+  {
+   "src": "slike/pik_fotheringham/mef2013_25.jpg",
+   "caption": "Pik Fotheringham, V greben, Britansko-Novozelandska odprava 2013 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-13-27.pdf"
+  }
+ ],
+ "pik_gama": [
+  {
+   "src": "slike/pik_gama/gama_01.jpg",
+   "caption": "Pik Gama, smer na SZ greben, levo Pik Letaveta, Baskovska odprava 2025 – Foto: Imanol Muro, vir: https://americanalpineclub.org/publications/aaj/djangart-range-four-ascents/"
+  },
+  {
+   "src": "slike/pik_gama/aaj2025_basque_1.jpg",
+   "caption": "Pik Manzano, Pik Gama, Pik Drug, Pik Tushunbodum, pregled pogorja proti jugu, Baskovska odprava 2025 – Podlaga Google Earth, vir: https://americanalpineclub.org/publications/aaj/djangart-range-four-ascents/"
+  }
+ ],
+ "pik_howard_bury": [
+  {
+   "src": "slike/pik_howard_bury/howard_bury_01.png",
+   "caption": "Pik Howard-Bury, Horseman's Horror, nad ledenikom Djangartynbashi, Angleško-Ameriška odprava 2010"
+  },
+  {
+   "src": "slike/pik_howard_bury/aaj2024_polish_1.jpg",
+   "caption": "Pik Howard-Bury, desno Pik Line, tabor na ledeniku Djangartynbashi, Poljska odprava 2024 – Vir: https://americanalpineclub.org/publications/aaj/djangart-range-line-peak"
+  },
+  {
+   "src": "slike/pik_howard_bury/mef2010_1.jpg",
+   "caption": "Pik Howard-Bury, Horseman's Horror (SZ stena), nad ledenikom Djangartynbashi, Angleško-Ameriška odprava 2010 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-10-16.pdf"
+  },
+  {
+   "src": "slike/pik_howard_bury/mef2010_8.jpg",
+   "caption": "Pik Howard-Bury, nad ledenikom Djangartynbashi, Angleško-Ameriška odprava 2010 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-10-16.pdf"
+  },
+  {
+   "src": "slike/pik_howard_bury/mef2010_9.jpg",
+   "caption": "Pik Howard-Bury, Horseman's Horror, nad ledenikom Djangartynbashi, Angleško-Ameriška odprava 2010 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-10-16.pdf"
+  },
+  {
+   "src": "slike/pik_howard_bury/mef2010_10.jpg",
+   "caption": "Pik Howard-Bury, Horseman's Horror, nad ledenikom Djangartynbashi, Angleško-Ameriška odprava 2010 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-10-16.pdf"
+  },
+  {
+   "src": "slike/pik_howard_bury/mef2010_11.jpg",
+   "caption": "Pik Howard-Bury, nad ledenikom Djangartynbashi, Angleško-Ameriška odprava 2010 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-10-16.pdf"
+  },
+  {
+   "src": "slike/pik_howard_bury/mef2010_14.jpg",
+   "caption": "Pik Illumination, Pik Howard-Bury, Angleško-Ameriška odprava 2010 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-10-16.pdf"
+  }
+ ],
+ "pik_illumination": [
+  {
+   "src": "slike/pik_illumination/illumination_01.png",
+   "caption": "Pik Illumination, Postcard for the Chief, Angleško-Ameriška odprava 2010"
+  },
+  {
+   "src": "slike/pik_illumination/mef2010_3.jpg",
+   "caption": "Pik Illumination, Postcard for the Chief (S greben in SV stena), Angleško-Ameriška odprava 2010 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-10-16.pdf"
+  },
+  {
+   "src": "slike/pik_illumination/mef2010_14.jpg",
+   "caption": "Pik Illumination, Pik Howard-Bury, Angleško-Ameriška odprava 2010 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-10-16.pdf"
+  },
+  {
+   "src": "slike/pik_illumination/mef2010_15.jpg",
+   "caption": "Pik Illumination, Postcard for the Chief, Angleško-Ameriška odprava 2010 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-10-16.pdf"
+  },
+  {
+   "src": "slike/pik_illumination/mef2010_16.jpg",
+   "caption": "Pik Illumination, Postcard for the Chief, Angleško-Ameriška odprava 2010 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-10-16.pdf"
+  }
+ ],
+ "pik_kasparov": [
+  {
+   "src": "slike/pik_kasparov/bristol2013_4.jpg",
+   "caption": "Pik Kasparov, The Willatt Ridge, Bristol odprava 2013 – Vir: https://americanalpineclub.org/wp-content/uploads/2014/07/aaj-13201212603-1404392270.pdf"
+  }
+ ],
+ "pik_kathryn": [
+  {
+   "src": "slike/pik_kathryn/kathryn_01.jpg",
+   "caption": "Pik Kathryn, Danska odprava 2011 – Vir: https://www.planetmountain.com/en/news/alpinism/kyrgyzstan-djangart-new-routes-by-danish-expedition.html"
+  }
+ ],
+ "pik_kinmundy": [
+  {
+   "src": "slike/pik_kinmundy/mef2013_2.jpg",
+   "caption": "Pik Kinmundy, smer prvega vzpona (greben na obzorju), Britansko-Novozelandska odprava 2013 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-13-27.pdf"
+  },
+  {
+   "src": "slike/pik_kinmundy/mef2013_26.jpg",
+   "caption": "Pik Kinmundy, smer prvega vzpona, Britansko-Novozelandska odprava 2013 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-13-27.pdf"
+  },
+  {
+   "src": "slike/pik_kinmundy/mef2013_27.jpg",
+   "caption": "Pik Kinmundy, smer prvega vzpona, Britansko-Novozelandska odprava 2013 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-13-27.pdf"
+  }
+ ],
+ "pik_laetitia": [
+  {
+   "src": "slike/pik_laetitia/mef2011_5.jpg",
+   "caption": "Pik Laetitia, dolina Kaichi, Odprava Brighton-Tremellen 2011 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-11-17.pdf"
+  },
+  {
+   "src": "slike/pik_laetitia/mef2011_6.jpg",
+   "caption": "Pik Laetitia, Odprava Brighton-Tremellen 2011 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-11-17.pdf"
+  },
+  {
+   "src": "slike/pik_laetitia/mef2011_7.jpg",
+   "caption": "Pik Laetitia, Odprava Brighton-Tremellen 2011 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-11-17.pdf"
+  },
+  {
+   "src": "slike/pik_laetitia/mef2011_10.jpg",
+   "caption": "Pik Laetitia, The Phoenix (SZ stena), Odprava Brighton-Tremellen 2011 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-11-17.pdf"
+  }
+ ],
+ "pik_lea": [
+  {
+   "src": "slike/pik_lea/lea_01.jpg",
+   "caption": "Pik Lea, Danska odprava 2011 – Vir: https://www.planetmountain.com/en/news/alpinism/kyrgyzstan-djangart-new-routes-by-danish-expedition.html"
+  },
+  {
+   "src": "slike/pik_lea/pm2011_danish_3.jpg",
+   "caption": "Pik Lea, sestop, Danska odprava 2011 – Vir: https://www.planetmountain.com/en/news/alpinism/kyrgyzstan-djangart-new-routes-by-danish-expedition.html"
+  }
+ ],
+ "pik_letaveta": [
+  {
+   "src": "slike/pik_letaveta/aaj2025_basque_4.jpg",
+   "caption": "Pik Letaveta (levo), Pik Gama, smer na SZ greben Pik Gama, Baskovska odprava 2025 – Foto: Imanol Muro, vir: https://americanalpineclub.org/publications/aaj/djangart-range-four-ascents/"
+  },
+  {
+   "src": "slike/pik_letaveta/mef2013_19.jpg",
+   "caption": "Pik Letaveta, S stran, Britansko-Novozelandska odprava 2013 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-13-27.pdf"
+  }
+ ],
+ "pik_line": [
+  {
+   "src": "slike/pik_line/aaj2024_polish_1.jpg",
+   "caption": "Pik Howard-Bury, desno Pik Line, tabor na ledeniku Djangartynbashi, Poljska odprava 2024 – Vir: https://americanalpineclub.org/publications/aaj/djangart-range-line-peak"
+  },
+  {
+   "src": "slike/pik_line/aaj2024_polish_2.jpg",
+   "caption": "Pik Line, White on Black, nad zahodnim krakom ledenika Djangartynbashi, Poljska odprava 2024 – Vir: https://americanalpineclub.org/publications/aaj/djangart-range-line-peak"
+  },
+  {
+   "src": "slike/pik_line/aaj2024_polish_3.jpg",
+   "caption": "Pik Line, White on Black, Poljska odprava 2024 – Vir: https://americanalpineclub.org/publications/aaj/djangart-range-line-peak"
+  }
+ ],
+ "pik_little": [
+  {
+   "src": "slike/pik_little/bristol2013_2.jpg",
+   "caption": "Pik Little, Consolation Route, Bristol odprava 2013 – Vir: https://americanalpineclub.org/wp-content/uploads/2014/07/aaj-13201212603-1404392270.pdf"
+  }
+ ],
+ "pik_macmillan": [
+  {
+   "src": "slike/pik_macmillan/mef2013_3.jpg",
+   "caption": "Pik MacMillan, Frima Face, nad ledenikom N2, Britansko-Novozelandska odprava 2013 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-13-27.pdf"
+  },
+  {
+   "src": "slike/pik_macmillan/mef2013_4.jpg",
+   "caption": "Pik MacMillan, Frima Face (SZ stena), nad ledenikom N2, Britansko-Novozelandska odprava 2013 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-13-27.pdf"
+  },
+  {
+   "src": "slike/pik_macmillan/mef2013_15.jpg",
+   "caption": "Pik MacMillan, Frima Face, Britansko-Novozelandska odprava 2013 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-13-27.pdf"
+  },
+  {
+   "src": "slike/pik_macmillan/mef2013_16.jpg",
+   "caption": "Pik MacMillan, Frima Face, Britansko-Novozelandska odprava 2013 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-13-27.pdf"
+  },
+  {
+   "src": "slike/pik_macmillan/mef2013_18.jpg",
+   "caption": "Pik MacMillan, sestop, Britansko-Novozelandska odprava 2013 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-13-27.pdf"
+  }
+ ],
+ "pik_manzano": [
+  {
+   "src": "slike/pik_manzano/manzano_01.jpg",
+   "caption": "Pik Manzano, V stena in S greben, Baskovska odprava 2025 – Vir: https://americanalpineclub.org/publications/aaj/djangart-range-four-ascents/"
+  },
+  {
+   "src": "slike/pik_manzano/aaj2025_basque_1.jpg",
+   "caption": "Pik Manzano, Pik Gama, Pik Drug, Pik Tushunbodum, pregled pogorja proti jugu, Baskovska odprava 2025 – Podlaga Google Earth, vir: https://americanalpineclub.org/publications/aaj/djangart-range-four-ascents/"
+  }
+ ],
+ "pik_ozon": [
+  {
+   "src": "slike/pik_ozon/bristol2013_5.jpg",
+   "caption": "Pik Ozon, Enrichment Route, Bristol odprava 2013 – Vir: https://americanalpineclub.org/wp-content/uploads/2014/07/aaj-13201212603-1404392270.pdf"
+  }
+ ],
+ "pik_rakhmat": [
+  {
+   "src": "slike/pik_rakhmat/rakhmat_01",
+   "caption": "Pik Rakhmat, Customized Ice Axes and Wet Boots (SV greben), Španska odprava 2011 – Vir: https://americanalpineclub.org/publications/aaj/rakhmat-5144m-north-face-and-northeast-ridge-pik-4887m-west-face-and-south-ridge-tushunbodum-5081m-north-face/"
+  },
+  {
+   "src": "slike/pik_rakhmat/aaj2011_spanish_5.jpg",
+   "caption": "Pik Rakhmat, Customized Ice Axes and Wet Boots, nad vzhodnim krakom ledenika Djangartynbashi, Španska odprava 2011 – Vir: https://americanalpineclub.org/publications/aaj/rakhmat-5144m-north-face-and-northeast-ridge-pik-4887m-west-face-and-south-ridge-tushunbodum-5081m-north-face/"
+  },
+  {
+   "src": "slike/pik_rakhmat/mef2010_5.jpg",
+   "caption": "Pik Rakhmat, vrh 5066 m, Angleško-Ameriška odprava 2010 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-10-16.pdf"
+  }
+ ],
+ "pik_sutherland": [
+  {
+   "src": "slike/pik_sutherland/sutherland_01.png",
+   "caption": "Pik Sutherland, Will Your Anchor Hold?, Angleško-Ameriška odprava 2010"
+  },
+  {
+   "src": "slike/pik_sutherland/mef2010_2.jpg",
+   "caption": "Pik Sutherland, Will Your Anchor Hold? (V stena), Angleško-Ameriška odprava 2010 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-10-16.pdf"
+  },
+  {
+   "src": "slike/pik_sutherland/mef2010_12.jpg",
+   "caption": "Pik Sutherland, Will Your Anchor Hold?, Angleško-Ameriška odprava 2010 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-10-16.pdf"
+  },
+  {
+   "src": "slike/pik_sutherland/mef2010_13.jpg",
+   "caption": "Pik Sutherland, Angleško-Ameriška odprava 2010 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-10-16.pdf"
+  }
+ ],
+ "pik_topor": [
+  {
+   "src": "slike/pik_topor/bristol2013_7.jpg",
+   "caption": "Pik Topor, Improv Gully, Bristol odprava 2013 – Vir: https://americanalpineclub.org/wp-content/uploads/2014/07/aaj-13201212603-1404392270.pdf"
+  }
+ ],
+ "pik_tushunbodum": [
+  {
+   "src": "slike/pik_tushunbodum/tushunbodum_01.jpeg",
+   "caption": "Pik Tushunbodum, S stena, (1) Santa Bárbara, Baskovska odprava 2025, (2) Si la Cornisa Vol, Španska odprava 2011 – Vir: https://americanalpineclub.org/publications/aaj/djangart-range-four-ascents/"
+  },
+  {
+   "src": "slike/pik_tushunbodum/aaj2025_basque_1.jpg",
+   "caption": "Pik Manzano, Pik Gama, Pik Drug, Pik Tushunbodum, pregled pogorja proti jugu, Baskovska odprava 2025 – Podlaga Google Earth, vir: https://americanalpineclub.org/publications/aaj/djangart-range-four-ascents/"
+  }
+ ],
+ "pik_vinton_boot": [
+  {
+   "src": "slike/pik_vinton_boot/aaj2013_brnz_2.jpg",
+   "caption": "Pik Vinton-Boot, Open Misère (SZ ledni žleb), Britansko-Novozelandska odprava 2013 – Vir: https://americanalpineclub.org/publications/aaj/seven-first-ascents-and-high-traverse-in-djangart-range/"
+  },
+  {
+   "src": "slike/pik_vinton_boot/aaj2013_brnz_4.jpg",
+   "caption": "Pik Vinton-Boot, Open Misère, Britansko-Novozelandska odprava 2013 – Vir: https://americanalpineclub.org/publications/aaj/seven-first-ascents-and-high-traverse-in-djangart-range/"
+  },
+  {
+   "src": "slike/pik_vinton_boot/mef2013_5.jpg",
+   "caption": "Pik Vinton-Boot, Open Misère (SZ stena), nad ledenikom N2, Britansko-Novozelandska odprava 2013 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-13-27.pdf"
+  },
+  {
+   "src": "slike/pik_vinton_boot/mef2013_13.jpg",
+   "caption": "Pik Vinton-Boot, Open Misère, nad ledenikom N2, Britansko-Novozelandska odprava 2013 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-13-27.pdf"
+  },
+  {
+   "src": "slike/pik_vinton_boot/mef2013_14.jpg",
+   "caption": "Pik Vinton-Boot, Open Misère, Britansko-Novozelandska odprava 2013 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-13-27.pdf"
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+# Opisi fotografij za ta vrh.
+# V vsako vrstico napiši ime datoteke, dvopičje in opis, npr.:
+# severna_stena.jpg: Severna stena z ledenika Djangart, avgust 2026
+# Vrstice, ki se začnejo z #, se ne upoštevajo.
+
+rakhmat_01: Pik Rakhmat, Customized Ice Axes and Wet Boots (SV greben), Španska odprava 2011 – Vir: https://americanalpineclub.org/publications/aaj/rakhmat-5144m-north-face-and-northeast-ridge-pik-4887m-west-face-and-south-ridge-tushunbodum-5081m-north-face/
+aaj2011_spanish_5.jpg: Pik Rakhmat, Customized Ice Axes and Wet Boots, nad vzhodnim krakom ledenika Djangartynbashi, Španska odprava 2011 – Vir: https://americanalpineclub.org/publications/aaj/rakhmat-5144m-north-face-and-northeast-ridge-pik-4887m-west-face-and-south-ridge-tushunbodum-5081m-north-face/
+mef2010_5.jpg: Pik Rakhmat, vrh 5066 m, Angleško-Ameriška odprava 2010 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-10-16.pdf

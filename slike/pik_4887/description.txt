@@ -1,0 +1,7 @@
+# Opisi fotografij za ta vrh.
+# V vsako vrstico napiši ime datoteke, dvopičje in opis, npr.:
+# severna_stena.jpg: Severna stena z ledenika Djangart, avgust 2026
+# Vrstice, ki se začnejo z #, se ne upoštevajo.
+
+4887_01: Pik 4887, He Perdut el Guant i les Forces (Z žleb in J greben), Španska odprava 2011 – Vir: https://americanalpineclub.org/publications/aaj/rakhmat-5144m-north-face-and-northeast-ridge-pik-4887m-west-face-and-south-ridge-tushunbodum-5081m-north-face/
+aaj2011_spanish_4.jpg: Pik 4887 (južni vrh), zadaj Pik Tushunbodum, Španska odprava 2011 – Vir: https://americanalpineclub.org/publications/aaj/rakhmat-5144m-north-face-and-northeast-ridge-pik-4887m-west-face-and-south-ridge-tushunbodum-5081m-north-face/

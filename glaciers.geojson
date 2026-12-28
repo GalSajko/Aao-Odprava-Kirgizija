@@ -1,0 +1,115 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Airy-Tör",
+    "name_local": "Айры-Төр",
+    "kind": "glacier",
+    "source": "© OpenStreetMap contributors (ODbL)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.737829,
+     41.555857
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Ak-Ögüz",
+    "name_local": "Ак-Өгүз",
+    "kind": "glacier",
+    "source": "© OpenStreetMap contributors (ODbL)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.947409,
+     41.655334
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Djangart",
+    "name_local": "Жаңгарт",
+    "kind": "glacier",
+    "source": "© OpenStreetMap contributors (ODbL)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.831243,
+     41.643683
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Kaichy",
+    "name_local": "Кайчы",
+    "kind": "glacier",
+    "source": "© OpenStreetMap contributors (ODbL)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.765469,
+     41.566629
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Djangarttyn-Bashy",
+    "name_local": "Жаңгарттын-Башы",
+    "kind": "glacier",
+    "source": "© OpenStreetMap contributors (ODbL)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.874719,
+     41.61508
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "N1",
+    "kind": "glacier",
+    "source": "Ime po poročilih odprav (2010–2013)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.975979,
+     41.661861
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "N2",
+    "kind": "glacier",
+    "source": "Ime po poročilih odprav (2010–2013)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     79.00455,
+     41.66569
+    ]
+   }
+  }
+ ]
+}

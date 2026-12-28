@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+  <meta name="robots" content="noindex, nofollow, noimageindex">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Djangart – zemljevid vzponov</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <aside id="sidebar">
+    <header>
+      <h1>Djangart</h1>
+      <p class="subtitle">Znane odprave in vzponi</p>
+    </header>
+
+    <section class="legend">
+      <div><span class="legend-icon" data-icon="peak-high"></span> Vrh nad 5000 m</div>
+      <div><span class="legend-icon" data-icon="peak-low"></span> Vrh pod 5000 m</div>
+      <div><span class="legend-icon" data-icon="basecamp"></span> Bazni tabor</div>
+      <div id="legend-basecamp-other" hidden><span class="legend-icon" data-icon="basecamp-other"></span> Bazni tabor druge odprave (tabor izbrane ni znan)</div>
+      <div><span class="legend-icon" data-icon="pass"></span> Prelaz</div>
+      <div><span class="legend-icon" data-icon="mine"></span> Rudnik</div>
+      <div><span class="legend-icon legend-road"></span> Cesta Ak-Shyirak – rudnik Togolok</div>
+      <label class="toggle"><input type="checkbox" id="toggle-labels"> Pokaži imena vrhov</label>
+    </section>
+
+    <section class="filters">
+      <h2>Filtri</h2>
+      <div class="filter-group">
+        <span class="filter-title">Višina:</span>
+        <label><input type="checkbox" id="f-high" checked> nad 5000 m</label>
+        <label><input type="checkbox" id="f-low" checked> pod 5000 m</label>
+      </div>
+      <details class="filter-group" id="f-exp-details">
+        <summary><span class="filter-title">Odprave:</span> <span id="f-exp-summary">vse</span></summary>
+        <div class="exp-actions">
+          <button type="button" id="f-exp-all">izberi vse</button>
+          <button type="button" id="f-exp-none">počisti</button>
+        </div>
+        <div id="f-expeditions" class="exp-list"></div>
+      </details>
+      <div id="filter-count" class="filter-count"></div>
+    </section>
+
+    <section>
+      <input type="search" id="peak-filter" placeholder="Išči vrh…" autocomplete="off">
+      <label class="sort-row">Razvrsti:
+        <select id="peak-sort">
+          <option value="elevation">po višini</option>
+          <option value="west-east">od zahoda proti vzhodu</option>
+          <option value="north-south">od severa proti jugu</option>
+          <option value="first-ascent">po letu prvega znanega vzpona</option>
+          <option value="ascents">po številu znanih vzponov</option>
+          <option value="route-length">po dolžini najdaljše smeri</option>
+          <optgroup label="po oddaljenosti od baznega tabora" id="sort-basecamps"></optgroup>
+        </select>
+      </label>
+      <div id="sort-extra"></div>
+      <button type="button" id="sort-add" class="sort-add" title="Dodaj merilo za vrhove, ki so po prejšnjih merilih enaki">+ dodaj merilo</button>
+      <h2>Vrhovi <span class="hint" id="sort-hint"></span></h2>
+      <ul id="peak-list" class="peak-list"></ul>
+    </section>
+
+    <section id="unlocated-section" hidden>
+      <h2>Vrhovi z neznano lokacijo</h2>
+      <div id="unlocated-list"></div>
+    </section>
+
+    <section id="unmatched-section" hidden>
+      <h2>Vzponi, ki niso povezani z vrhom</h2>
+      <ul id="unmatched-list" class="plain-list"></ul>
+    </section>
+
+    <footer>Podatki: <a href="expedition_reports.md">expedition_reports.md</a></footer>
+  </aside>
+
+  <button id="sidebar-toggle" type="button" aria-label="Pokaži/skrij seznam">☰</button>
+  <main id="map"></main>
+  <div id="error" hidden></div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+          integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="js/parser.js"></script>
+  <script src="js/terrain.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

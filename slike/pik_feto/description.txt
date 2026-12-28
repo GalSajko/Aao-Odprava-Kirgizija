@@ -1,0 +1,5 @@
+# Opisi fotografij za ta vrh.
+# V vsako vrstico napiši ime datoteke, dvopičje in opis, npr.:
+# severna_stena.jpg: Severna stena z ledenika Djangart, avgust 2026
+# Vrstice, ki se začnejo z #, se ne upoštevajo.
+bristol2013_6.jpg: Pik Feto, Brian Roberts Route (S stena), Bristol odprava 2013 – Vir: https://americanalpineclub.org/wp-content/uploads/2014/07/aaj-13201212603-1404392270.pdf

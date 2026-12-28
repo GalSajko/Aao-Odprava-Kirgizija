@@ -1,0 +1,7 @@
+# Opisi fotografij za ta vrh.
+# V vsako vrstico napiši ime datoteke, dvopičje in opis, npr.:
+# severna_stena.jpg: Severna stena z ledenika Djangart, avgust 2026
+# Vrstice, ki se začnejo z #, se ne upoštevajo.
+aaj2024_polish_1.jpg: Pik Howard-Bury, desno Pik Line, tabor na ledeniku Djangartynbashi, Poljska odprava 2024 – Vir: https://americanalpineclub.org/publications/aaj/djangart-range-line-peak
+aaj2024_polish_2.jpg: Pik Line, White on Black, nad zahodnim krakom ledenika Djangartynbashi, Poljska odprava 2024 – Vir: https://americanalpineclub.org/publications/aaj/djangart-range-line-peak
+aaj2024_polish_3.jpg: Pik Line, White on Black, Poljska odprava 2024 – Vir: https://americanalpineclub.org/publications/aaj/djangart-range-line-peak

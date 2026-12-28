@@ -1,0 +1,7 @@
+# Opisi fotografij za ta vrh.
+# V vsako vrstico napiši ime datoteke, dvopičje in opis, npr.:
+# severna_stena.jpg: Severna stena z ledenika Djangart, avgust 2026
+# Vrstice, ki se začnejo z #, se ne upoštevajo.
+bristol2013_1.jpg: Pik Currahee, Limbo Ridge, Bristol odprava 2013 – Vir: https://americanalpineclub.org/wp-content/uploads/2014/07/aaj-13201212603-1404392270.pdf
+pm2018_dutch_11.jpg: Pik Currahee, Line of Decline, Nizozemska odprava 2018 – Vir: https://www.planetmountain.com/en/news/alpinism/big-dutch-climbs-in-kyrgyzstan-djangart-range.html
+pm2018_dutch_12.jpg: Pik Currahee, Line of Decline, Nizozemska odprava 2018 – Vir: https://www.planetmountain.com/en/news/alpinism/big-dutch-climbs-in-kyrgyzstan-djangart-range.html

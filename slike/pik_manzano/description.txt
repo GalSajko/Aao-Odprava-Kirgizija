@@ -1,0 +1,7 @@
+# Opisi fotografij za ta vrh.
+# V vsako vrstico napiši ime datoteke, dvopičje in opis, npr.:
+# severna_stena.jpg: Severna stena z ledenika Djangart, avgust 2026
+# Vrstice, ki se začnejo z #, se ne upoštevajo.
+
+manzano_01.jpg: Pik Manzano, V stena in S greben, Baskovska odprava 2025 – Vir: https://americanalpineclub.org/publications/aaj/djangart-range-four-ascents/
+aaj2025_basque_1.jpg: Pik Manzano, Pik Gama, Pik Drug, Pik Tushunbodum, pregled pogorja proti jugu, Baskovska odprava 2025 – Podlaga Google Earth, vir: https://americanalpineclub.org/publications/aaj/djangart-range-four-ascents/

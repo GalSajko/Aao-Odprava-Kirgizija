@@ -1,0 +1,8 @@
+# Opisi fotografij za ta vrh.
+# V vsako vrstico napiši ime datoteke, dvopičje in opis, npr.:
+# severna_stena.jpg: Severna stena z ledenika Djangart, avgust 2026
+# Vrstice, ki se začnejo z #, se ne upoštevajo.
+aaj2013_brnz_3.jpg: Pik Fotheringham, Britansko-Novozelandska odprava 2013 – Vir: https://americanalpineclub.org/publications/aaj/seven-first-ascents-and-high-traverse-in-djangart-range/
+mef2013_1.jpg: Pik Fotheringham, V greben, nad ledenikom N2, Britansko-Novozelandska odprava 2013 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-13-27.pdf
+mef2013_24.jpg: Pik Fotheringham, tabor na ledeniku N2, Britansko-Novozelandska odprava 2013 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-13-27.pdf
+mef2013_25.jpg: Pik Fotheringham, V greben, Britansko-Novozelandska odprava 2013 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-13-27.pdf

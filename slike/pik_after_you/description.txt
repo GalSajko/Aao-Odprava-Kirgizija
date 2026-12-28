@@ -1,0 +1,20 @@
+# Opisi fotografij za ta vrh.
+# V vsako vrstico napiši ime datoteke, dvopičje in opis, npr.:
+# severna_stena.jpg: Severna stena z ledenika Djangart, avgust 2026
+# Vrstice, ki se začnejo z #, se ne upoštevajo.
+
+after_you_01: Pik After-You, V stena, Danska odprava 2011 – Vir: https://www.planetmountain.com/en/news/alpinism/kyrgyzstan-djangart-new-routes-by-danish-expedition.html
+aaj2013_brnz_1.jpg: (A) Pik After-You, (B) Pik Betelgeuse, (C) Pik Buddyness, (D) Pik 5207, (E) Djanghorn, J greben in prečenje do Pik Betelgeuse, nad ledenikom N1, Britansko-Novozelandska odprava 2013 – Vir: https://americanalpineclub.org/publications/aaj/seven-first-ascents-and-high-traverse-in-djangart-range/
+aaj2013_vice_1.jpg: Pik After-You, Turd-Burg Indirect (SZ stena in S greben), Ameriška VICE odprava 2013 – Vir: https://americanalpineclub.org/publications/aaj/first-ascents-of-peak-after-you-peak-5318m-peak-buddyness-and-other-summits/
+aaj2013_vice_3.jpg: Pik After-You, Turd-Burg Indirect, Ameriška VICE odprava 2013 – Vir: https://americanalpineclub.org/publications/aaj/first-ascents-of-peak-after-you-peak-5318m-peak-buddyness-and-other-summits/
+aaj2013_vice_4.jpg: Pik After-You, Pik Buddyness, Ameriška VICE odprava 2013 – Vir: https://americanalpineclub.org/publications/aaj/first-ascents-of-peak-after-you-peak-5318m-peak-buddyness-and-other-summits/
+bristol2013_8.jpg: Pik After-You, J stena, Bristol odprava 2013 – Vir: https://americanalpineclub.org/wp-content/uploads/2014/07/aaj-13201212603-1404392270.pdf
+mef2010_6.jpg: Pik After-You, nad ledenikom N1, Angleško-Ameriška odprava 2010 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-10-16.pdf
+mef2010_7.jpg: Pik After-You, nad ledenikom N2, Angleško-Ameriška odprava 2010 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-10-16.pdf
+mef2011_2.jpg: Pik After-You, Odprava Brighton-Tremellen 2011 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-11-17.pdf
+mef2011_9.jpg: Pik After-You, Z stena, poskus vzpona, Odprava Brighton-Tremellen 2011 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-11-17.pdf
+mef2013_6.jpg: Djanghorn, Pik 5207, Pik Buddyness, Pik Betelgeuse, Pik After-You, J greben in prečenje do Pik Betelgeuse, Britansko-Novozelandska odprava 2013 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-13-27.pdf
+mef2013_7.jpg: Djanghorn, Pik 5207, Pik Buddyness, Pik Betelgeuse, Pik After-You ('Dawn Wall'), nad ledenikom N2, Britansko-Novozelandska odprava 2013 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-13-27.pdf
+mef2013_8.jpg: Djanghorn, Pik After-You, V stena ('Dawn Wall'), nad ledenikom N2, Britansko-Novozelandska odprava 2013 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-13-27.pdf
+mef2013_10.jpg: Pik After-You, nad ledenikom N1, Britansko-Novozelandska odprava 2013 – Vir: https://www.mef.org.uk/uploads/uploads/MEF-13-27.pdf
+https://www.youtube.com/watch?v=KvyVNC5YVDQ: Pik After-You, Turd-Burg Indirect, film Djangart Unchained, Ameriška VICE odprava 2013 – Vir: https://www.youtube.com/watch?v=KvyVNC5YVDQ
